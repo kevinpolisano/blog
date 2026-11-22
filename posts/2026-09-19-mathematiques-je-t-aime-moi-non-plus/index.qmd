@@ -272,6 +272,10 @@ Dans cette section je passe en revue une liste d'explications non exhaustive du 
 
 <!-- Les résultats TIMSS 2003 ont montré que 37% des élèves américains considèrent les mathématiques comme la matière la plus difficile [@inc_math_2005]. -->
 
+### Le caractère cumulatif de la matière
+
+<!-- Zelda -->
+
 ### Les mathématiques modernes
 
 ### Le rapport à l'erreur
@@ -921,9 +925,13 @@ Je dois dire avant toute chose que je ne suis pas très fan de ce type de formul
 
 *"Changer le regard sur les mathématiques"* sera donc une conséquence souhaitée, mais ce n'est qu'en levant les obstacles (cf. les raisons du désamour) et au travers une certaine *praxis* renouvelée que pourra s'opérer ce changement.
 
->  Les mathématiques ne sont pas condamner à diviser la population entre initiés et exclus. Dépasser le clivage entre "vaincus" et "convaincus" demande de repenser en profondeur la perception de ce que signifie "faire des mathématiques", et de plonger au coeur même des mécanismes de la pensée. [@duminil-copin_autre_2026] 
+>  Les mathématiques ne sont pas condamner à diviser la population entre initiés et exclus. Dépasser le clivage entre "vaincus" et "convaincus" demande de repenser en profondeur la perception de ce que signifie "faire des mathématiques", et de plonger au cœur même des mécanismes de la pensée. [@duminil-copin_autre_2026] 
 
 Considérons trois examples pour illustrer ces mécanismes et entrevoir les mathématiques comme *"science de l'imagination"*.
+
+<!-- ### La bosse des maths -->
+
+<!-- Sylvie Weil, la fille d'André, est née peu de temps avant la mort de Simone. Son expérience familiale était d'être confondue avec sa tante, ignorée ou rabaissée par son père et de ne pas être reconnue et appréciée par ceux qui se trouvaient dans son orbite.  Sa quête perdue pour comprendre les mathématiques d'André reflète étrangement le désir de Simone de comprendre le travail d'André et le désir de Sylvie d'être vue comme sa propre personne, de ne pas être dans l'ombre de Simone. -->
 
 ### Des exemples convoquant l'imagination
 
@@ -933,9 +941,11 @@ Les passages qui suivent sont extraits de [@lockhart2009mathematician].
 
 > S’il existe un principe esthétique unificateur en mathématiques, c’est bien celui-ci : **ce qui est simple est beau**. Les mathématiciens aiment réfléchir aux choses les plus simples possibles, et ces choses sont, par nature, imaginaires. Par exemple, si j’ai envie de réfléchir à des formes — ce qui m’arrive souvent —, je peux imaginer un triangle à l’intérieur d’un rectangle : 
 
+[^tri]: La géométrie n'est-elle pas l'art de raisonner juste sur des figures fausses ?
+
 ![](images/lamentation-mathematicien-triangle.png){width=50% fig-align="center"}
 
-> Je me demande **quelle proportion du rectangle est occupée par le triangle** — les deux tiers, peut-être ? Il est important de comprendre que je ne parle pas ici de ce dessin représentant un triangle dans un rectangle. Je ne parle pas non plus d’un triangle métallique qui ferait partie de la structure d’un pont. Il n’y a aucun objectif pratique caché. Je ne fais que jouer. **C’est cela, les mathématiques : s’interroger, jouer, se divertir en faisant appel à son imagination.** [...] Nous pouvons donc jouer, imaginer tout ce qui nous plaît, créer des structures et nous poser des questions à leur sujet. Mais comment répondre à ces questions ? Cela n’a rien à voir avec les sciences. Il n’existe aucune expérience — avec des éprouvettes, du matériel ou autre — qui puisse me révéler la vérité sur un pur produit de mon imagination. La seule façon d’accéder à la vérité au sein de notre imaginaire est de faire appel à cet imaginaire lui-même, ce qui demande un travail ardu. Dans le cas du triangle inscrit dans son rectangle, j’aperçois quelque chose de simple et d’élégant : 
+> Je me demande **quelle proportion du rectangle est occupée par le triangle** — les deux tiers, peut-être ? Il est important de comprendre que je ne parle pas ici de ce dessin représentant un triangle dans un rectangle[^tri]. Je ne parle pas non plus d’un triangle métallique qui ferait partie de la structure d’un pont. Il n’y a aucun objectif pratique caché. Je ne fais que jouer. **C’est cela, les mathématiques : s’interroger, jouer, se divertir en faisant appel à son imagination.** [...] Nous pouvons donc jouer, imaginer tout ce qui nous plaît, créer des structures et nous poser des questions à leur sujet. Mais comment répondre à ces questions ? Cela n’a rien à voir avec les sciences. Il n’existe aucune expérience — avec des éprouvettes, du matériel ou autre — qui puisse me révéler la vérité sur un pur produit de mon imagination. La seule façon d’accéder à la vérité au sein de notre imaginaire est de faire appel à cet imaginaire lui-même, ce qui demande un travail ardu. Dans le cas du triangle inscrit dans son rectangle, j’aperçois quelque chose de simple et d’élégant : 
 
 ![](images/lamentation-mathematicien-triangle-ligne.png){width=50% fig-align="center"}
 
@@ -992,6 +1002,8 @@ La première fois que j'ai pris connaissance de cette anecdote, au cours de mon 
 [^45]: J'ai d'ailleurs cru à ce moment là que Gauss fut le premier à découvrir ce résultat, qu'on désigne d'ailleurs bien souvent par "formule de sommation de Gauss", alors que ce résultat était connu depuis des siècles. En lisant le traité du triangle arithmétique de Pascal je suis retombé sur cette formule, triangle arithmétique qui n'a d'ailleurs pas attendu Pascal non plus pour être découvert, en vertu de la loi de Stiegler affirmant qu'«une découverte scientifique ne porte jamais le nom de son auteur» (ironiquement Stigler lui-même précise que cette loi n’est pas de lui, mais du sociologue Robert K. Merton, illustrant ainsi sa propre loi). Évidemment *jamais* est un tantinet exagéré, Luc Ferry dirait 99% des découvertes ! Non même pas :-)
 
 > Mais je crains que la répétition constante de ce genre d'histoires ne donne l'impression que les mathématiques sont un jeu réservé à ceux qui, tout au long de leur vie, font preuve d'une intelligence fulgurante. [@hayes_gausss_2006]
+
+![Dans un entretien accordé au [Clay Mathematics Institute](https://www.claymath.org/library/annual_report/ar2008/08Interview.pdf) en 2008, [Maryam Mirzakhani](https://fr.wikipedia.org/wiki/Maryam_Mirzakhani) interrogée sur ses premiers souvenirs liés aux mathématiques, explique que son grand frère lui a parlé au collège du problème consistant à additionner les nombres de 1 à 100. Elle qui rêvait d'être écrivaine, tomba sous le charme des mathématiques : *"Je pense qu'il avait lu dans une revue de vulgarisation scientifique comment Gauss avait résolu ce problème. La solution était tout à fait fascinante pour moi. C'était la première fois que j'appréciais une belle solution, même si je n'aurais pas pu la trouver moi-même."* Ce qui ne l'a pas empêché, en 2014, d'être la première femme à obtenir la [médaille Fields](https://fr.wikipedia.org/wiki/M%C3%A9daille_Fields), la plus haute distinction en mathématiques.](images/maryam-mirzakhani.png)
 
 Et pourtant nous allons voir que l'inspiration du petit Gauss n'est peut-être en réalité pas moins accessible que ne l'était celle qui découpait mentalement par une ligne le rectangle en deux parties dans l'exemple précédent. L'anecdote est au contraire racontée de manière à nous impressionner. Cette histoire trouve sa source dans un essai commémoratif publié en 1856 par [@sartotrius_von_waltershausen_gauss_1856], collègue et ami de Gauss, un an après sa mort :
 
@@ -1162,6 +1174,8 @@ La fonction $h$ est elle-même continue et change de signe sur l'intervalle $[0,
 
 </details>
 
+Lorsque vous lisez une démonstration formelle comme celle-ci (et encore dans un langage semi-formel où je donne des descriptions informelles associées aux opérations mathématiques, j'aurais pu seulement dérouler la preuve de façon exclusivement symbolique), elle peut vous sembler absconce sous les auspices de la rigueur mathématique, alors même qu'elle ne renferme que des idées simples.
+
 <details>
   <summary>Solution intuitive "avec les mains"</summary>
   
@@ -1172,6 +1186,10 @@ La fonction $h$ est elle-même continue et change de signe sur l'intervalle $[0,
 La solution mathématique ne fait que traduire rigoureusement cette intuition première, montrant une fois de plus qu'*un texte mathématique peut avoir l’air horriblement compliqué et pourtant n’exprimer que des idées très simples*. Le [Théorème des Valeurs Intermédiaires](https://fr.wikipedia.org/wiki/Th%C3%A9or%C3%A8me_des_valeurs_interm%C3%A9diaires) lui-même exprime une idée très simple, une fonction continue sur un intervalle se traduit graphiquement par une courbe que l'on peut tracer sans lever le crayon de la feuille. Si on doit relier le point de départ en bas à gauche au point d'arrivée en haut à droite sans lever votre crayon, on est donc obligé de couper n'importe quelle ligne horizontale tracée entre les deux. C'est très visuel. On est donc assuré que toutes les valeurs intermédiaires seront atteintes au moins une fois. Par exemple si un enfant mesure 1m40 à 10 ans puis 1m70 à 15 ans, on sait qu'entre 10 et 15 ans il sera passé par toutes les tailles entre 1m40 et 1m70 (la ligne horizontale étant la réglette mesurant la hauteur).
 
 ![](images/theoreme-valeurs-intermediaires.png)
+
+<div style="display: flex; justify-content: center;">
+<iframe width="560" height="315" src="https://www.youtube.com/embed/5OEXQiqViLY?si=9HE_rK_EEBn8BgoF&amp;start=77" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+</div>
 
 ### Du rôle de l'imagination en mathématiques
 
@@ -1221,9 +1239,7 @@ Et puis, une fois l'aventure d'explorateur terminée, lorsque l'on a frayé un c
  
 C'est de ces gestes que nous allons maintenant parler.
 
-### Les représentations mentales des  mathématicien.ne.s
-
-#### Les gestes invisibles de l'esprit
+### Les gestes invisibles de l'esprit
 
 David Bessis est selon moi celui qui a le mieux décrit au grand public l'expérience vécue des  mathématicien.ne.s en acte. Il nous livre un récit introspectif sur la manière dont il a découvert *comment* faire des maths efficacement en s'appuyant sur des images mentales et en faisant la part belle au corps et à l'intuition. 
 
@@ -1267,13 +1283,158 @@ connaissance, et de l'élever peu à peu au plus haut point, auquel la médiocri
 courte durée de ma vie lui pourront permettre d'atteindre." 
 
 
-En mathématiques, l'obstacle est épistémologique et le saut est conceptuel. L'élève doit dépasser ses intuitions initiales ou ses connaissances antérieures pour comprendre une notion entièrement nouvelle. Rappelez-vous lorsque vous avez pour la première fois au collège été confronté à l'[inconnue](https://fr.wikipedia.org/wiki/Inconnue_(math%C3%A9matiques)) $x$ ! Passé de l'arithmétique à l'algèbre, c'était métaphoriquement passer d'une barre d'1m80 à une barre de 2m, une montée en abstraction qui vous a certainement demandé de reconfigurer votre intuition et d'élaborer de nouveaux gestes pour appréhender cette nouvelle notion. Le signe égal (=) acquiert en algèbre une nouvelle signification, il ne s'interprète plus seulement comme en arithmétique par "donne le résultat" (inscrit dans le membre de droite, $2+2 = 4$), mais comme "est équivalent à" c'est-à-dire vu comme une "balance"[^39] qui équilibre le membre de droite et le membre de gauche ($2x+1=3x+5$). L'élève passe d'un calcul à effectuer à des relations à manipuler (avec des gestes à maîtriser – et faire sens – comme passer un terme d'un côté ou de l'autre du signe égal, associé à un déplacement virtuel des symboles dans sa tête). L'évaluation n'est plus immédiate, on suspend la quantité qu'on troque pour le symbole, et on manipule une entité abstraite en tant que telle (l'inconnue $x$ que l'on cherche à isoler). Jouer avec ces gestes algébriques jusqu'à les trouver naturels, familiers et puissants. 
+En mathématiques, l'obstacle est épistémologique et le saut est conceptuel. L'élève doit dépasser ses intuitions initiales ou ses connaissances antérieures pour comprendre une notion entièrement nouvelle. Rappelez-vous lorsque vous avez pour la première fois au collège été confronté à l'[inconnue](https://fr.wikipedia.org/wiki/Inconnue_(math%C3%A9matiques)) $x$ ! Passer de l'arithmétique à l'algèbre, c'était métaphoriquement passer d'une barre d'1m80 à une barre de 2m, une montée en abstraction qui vous a certainement demandé de reconfigurer votre intuition et d'élaborer de nouveaux gestes pour appréhender cette nouvelle notion. Le signe égal (=) acquiert en algèbre une nouvelle signification, il ne s'interprète plus seulement comme en arithmétique par "donne le résultat" (inscrit dans le membre de droite, $2+2 = 4$), mais comme "est équivalent à" c'est-à-dire vu comme une "balance"[^39] qui équilibre le membre de droite et le membre de gauche ($2x+1=3x+5$). L'élève passe d'un calcul à effectuer à des relations à manipuler (avec des gestes à maîtriser – et faire sens – comme passer un terme d'un côté ou de l'autre du signe égal, associé à un déplacement virtuel des symboles dans sa tête). L'évaluation n'est plus immédiate, on suspend la quantité qu'on troque pour le symbole, et on manipule une entité abstraite en tant que telle (l'inconnue $x$ que l'on cherche à isoler). Jouer avec ces gestes algébriques jusqu'à les trouver naturels, familiers et puissants. 
 
 [^39]: Pierre Hérigone, dans son Cursus mathematicus de 1634, utilise "pour décrypter le signe égal, ici donné par 2|2, deux 2 séparés par une barre verticale qui joue à la manière du pivot d’une balance" [@guichard_lecriture_2012]. 
 
 > Carpenter et al. (1993), Carpenter et Franke (2001), Radford (2011) et Squalli (2015) prônent le renforcement d’une arithmétique signifiante se concentrant sur les concepts, les relations et les structures numériques. Certaines notions mathématiques y prennent un nouveau statut, en particulier l’égalité qui doit être conçue comme une relation d’équivalence (Theis, 2005; Osana et al., 2012). Cette arithmétique repose sur **une vision des nombres et des opérations qui est plus structurale que calculatoire** (Squalli, 2015). Dans cette optique, Carpenter et al. (2003) proposent des pistes pour développer chez les jeunes enfants ce qu’ils appellent une «pensée relationnelle», basée sur les propriétés fondamentales des opérations et les propriétés basiques de l’égalité, pour analyser un problème et avancer vers une solution. Ces auteurs préconisent en premier lieu un travail sur le signe égal, destiné à amener les élèves à le percevoir comme représentant une égalité de part et d’autre plutôt que comme une injonction à effectuer un calcul et écrire une réponse. [...] Radford (2014) parle à ce propos d’une **«domestication des yeux» qui s’accompagne d’une «domestication des gestes» et du «discours»**. Pour lui, la pensée algébrique se développe à travers une activité cognitive ancrée dans les sens (sensuous cognition). **La perception, le discours, les gestes et l’imagination interagissent pour concourir à la mise au jour de nouvelles relations systémiques** structurantes entre les composantes matérielles et spirituelles de la pensée. [@venant_developper_2019]
 
-#### Le rôle des symboles, du langage-image et des analogies
+
+
+### L'écriture et le dessin comme supports et sédimentation de l'imagination
+
+#### La pré-algèbre : des babyloniens à l'âge d'or de la civilisation arabe
+
+Voici l'un des plus anciens textes mathématiques connu, la fameuse tablette d'argile babylonienne n°13901 écrite en cunéiforme et datant du 18ème siècle **avant** J.-C (il y a 3800 ans) ! 
+
+![BM 13901 © The Trustees of the British Museum](images/BM13901.jpg){width=50% fig-align="center"}
+
+Ce texte [BM 13901](https://fr.wikipedia.org/wiki/BM_13901) contient 24 problèmes mathématiques détaillant la résolution d'équations du second degré ! Ci-après la traduction du problème n°1 par [François Thureau-Dangin](https://fr.wikipedia.org/wiki/Fran%C3%A7ois_Thureau-Dangin), que j'adapte légèrement en convertissant les fractions sexagésimales dans notre système décimal : 
+
+> J’ai additionné la surface et le côté de mon carré : trois quarts.  
+> Tu poseras 1, l’unité. Tu fractionneras en deux 1 : un demi.  
+> Tu croiseras (multiplieras) un demi et un demi : un quart.  
+> Tu ajouteras un quart à trois quarts : 1.  
+> C’est le carré de 1.  
+> Tu soustrairas de un le un demi que tu as croisé : un demi est le côté du carré.  
+
+En d'autres termes, avec nos notations modernes, les scribes babyloniens venaient de résoudre l'équation : $$ {\color{red}x^2} + {\color{green}x} = {\color{blue}\frac{3}{4}}$$
+dont la solution positive est bien $x=\frac{1}{2}$. 
+
+Comment étaient-ils capables d'une telle prouesse ? Il pourrait être tentant de plaquer une lecture moderne sur leur manière de penser ces problèmes, comme s'ils manipulaient des expressions algébriques telles que nous les concevons aujourd'hui. Ce fut probablement l'écueil de Thureau-Dangin. Un autre historien, [Jens Høyrup](https://fr.wikipedia.org/wiki/Jens_H%C3%B8yrup), proposa quant à lui une autre lecture et traduction du problème [@hoyrup_algebre_2010, Chapitre 2] :
+
+> 1. La surface et ma confrontation j'ai empilées: trois quarts. 1, le forjet, tu poses.  
+> 2. La demi-part de 1 tu brises, un demi et un demi fais tenir.  
+> 3. Un quart à trois quart tu ajoutes: auprès de 1, 1 est égal.  
+> 4. Un demi que tu as fait tenir de l'intérieur de 1 tu arraches: un demi est la confrontation. 
+
+Décorticons ces 4 étapes : 
+
+1. L'analyse lexicale plus finement menée de Høyrup troque le mot initial d'addition par celui "d'empilement". En effet une [surface carrée]{style="color: red;"} (deux dimensions, d'aire $x^2$) et un côté (d'une dimension, de longueur $x$ qui se "confronte" au carré) ne peuvent pas être à strictement parler "additionnés" puisqu'ils sont de natures hétérogènes (de dimensions différentes). En revanche on peut voir le nombre $x$ comme l'aire d'un [rectangle]{style="color: green;"} de longueur 1 et de largeur $x$ (lequel "saillit" du carré comme le [forjet](https://fr.wiktionary.org/wiki/forjet) d'un bâtiment), et ainsi empiler ces deux surfaces juxtaposées (comme on le ferait de deux parcelles de terrain) pour obtenir une [surface totale]{style="color: blue;"} de trois quarts. La question étant alors de calculer quelle valeur de $x$ (côté du carré) réalise cette surface.
+
+![](images/completion-carre-empilement.png){width=80% fig-align="center"}
+
+2. L'astuce géométrique pour répondre à cette question consiste à "briser" le [rectangle]{style="color: green;"} en deux moitiés de longueur $\frac{1}{2}$ (et toujours de largeur $x$), puis à pivoter et déplacer la demi-part extérieure du [rectangle]{style="color: green;"} en dessous du [carré]{style="color: red;"} afin de former un [gnomon](https://fr.wikipedia.org/wiki/Gnomon_(g%C3%A9om%C3%A9trie)), à savoir ici un plus grand carré auquel on retire un coin (lui-même carré, en pointillés).
+
+![](images/completion-carre-gnomon.png){width=50% fig-align="center"}
+
+3. Un quart est précisément la surface du [petit carré]{style="color: orange;"} de taille $\frac{1}{2}\times \frac{1}{2}$ et trois quart est la surface du [gnomon]{style="color: blue;"} (puisque l'on a fait que réorganiser la parcelle formée à l'étape 1). Le petit carré et le gnomon forment le [grand carré]{style="color: magenta;"}, qui est ainsi de surface ${\color{orange}\frac{1}{4}}+{\color{blue}\frac{3}{4}}={\color{magenta}1}$ et donc de côté égal à 1 (ce que signifie la formule étrange *"auprès de 1, 1 est égal"*).
+
+![](images/completion-carre-identite.png){fig-align="center"}
+
+4. Pour trouver le côté $x$ du [carré]{style="color: red;"} initial il faut maintenant soustraire à la largeur du [grand carré]{style="color: magenta;"} celle du [petit carré]{style="color: orange;"} : $x=1-\frac{1}{2}=\frac{1}{2}$.
+
+Autrement dit, comme Mr Jourdain, les babyloniens résolvaient sans le savoir un polynôme de degré 2 en manipulant une [identité remarquable](https://fr.wikipedia.org/wiki/Identit%C3%A9_remarquable) sous sa version géométrique. Et oui, vous l'avez probablement reconnue :
+
+![](images/identite-remarquable.png){fig-align="center"}
+
+Combien d'élèves de collège apprennent par coeur l'identité remarquable $(a+b)^2=a^2+2ab+b^2$ sans en percevoir le sens géométrique ? De même pour la distributivité du produit $(a+b)(c+d)=ac+ad+bc+bd$ en décomposant le rectangle de largeur $a+b$ et de hauteur $c+d$ en quatre sous-rectangles. Ou encore pour la formule du [discriminant](https://fr.wikipedia.org/wiki/Discriminant) $\Delta=b^2-4ac$ donnant lieu aux deux solutions : $$ x = - {\color{green}\frac{b}{2a}} \pm \sqrt{{\color{orange}\left(\frac{b}{2a}\right)^2} - {\color{blue}\frac ca}} $$ 
+
+pour résoudre en toute généralité l'équation du second degré, via une complétion du carré déguisée : 
+
+$$ {\color{red}ax^2}+{\color{green}bx}+{\color{blue}c}={\color{red}a}\biggl((x+ {\color{green}\frac b {2a}})^2-\frac{{\color{orange}b^2}-{\color{blue}4ac}}{{\color{red}4a^2}}\biggr)=0 $$
+
+![[Wikipédia - Complétion du carré](https://fr.wikipedia.org/wiki/Compl%C3%A9tion_du_carr%C3%A9)](images/Completing_the_square.gif){fig-align="center"}
+
+Il me semble que cette [algèbre géométrique](https://fr.wikipedia.org/wiki/Alg%C3%A8bre_g%C3%A9om%C3%A9trique) est particulièrement propice à cette *domestication des yeux» qui s’accompagne d’une «domestication des gestes» et du «discours»* permettant d'appréhender **avec sens** les relations algébriques que les élèves doivent utiliser. Ce n'est peut-être pas un hasard si historiquement la géométrie a accompagné la pensée algébrique, jusqu'au IXe siècle avec [Al-Khwârizmî](https://fr.wikipedia.org/wiki/Al-Khw%C3%A2rizm%C3%AE)[^60] considéré comme le père de l'algèbre, qui établit les démonstrations[^61] de la résolution systématique des équations du second degré en s'appuyant sur le même type de raisonnement géométrique, avec la patte de la rigueur des mathématiques grecques[^64]. Grâce à quoi il pose les bases de l'algèbre en développant dans son ouvrage fondateur [@alkhwarizmi_abrege_calcul] une classification systématique des équations ramenées à [six formes canoniques](https://fr.wikipedia.org/wiki/Abr%C3%A9g%C3%A9_du_calcul_par_la_restauration_et_la_comparaison#Premi%C3%A8re_partie) (chacune ayant sa propre démonstration géométrique); ainsi que des opérations formalisées pour se ramener à ces six cas qu'il nomme :
+
+- *al-jabr*[^62] (**restauration**) : qui consiste à "réparer" une quantité diminuée en lui ajoutant ce qui lui manque, autrement dit à éliminer les termes négatifs[^63];
+
+- *al-muqabala* (**confrontation**) : qui regroupe les termes d'une même puissance afin que des quantités de même type ne se retrouvent pas à la fois dans les deux "membres de l'équation". 
+
+Déplacer, compléter, retrancher, réparer... Appliquer *al-jabr* et *al-muqabala* demande d'imaginer le déplacement d'une quantité d'un membre à l'autre de l'égalité, ou le rabattement d'un rectangle sur un carré pour compléter une figure. Ce sont des opérations mentales visuelles qui couplent des gestes de déplacement géométrique de figures (dits *cut-and-paste*) à des gestes d'écriture répétés et codifiés par le discours, qui ont fini par se sédimenter des siècles plus tard en simples règles syntaxiques et symboliques (comme "passer un terme de l'autre côté en changeant son signe"). Je trouve qu'il serait intéressant de mettre en oeuvre des séquences didactiques qui *ré-invente les formules* en revisitant les séquences historiques [@radford_quadratic_1996;@radford_second_2000], quitte comme on l'a fait par les hybrider à une terminologie moderne (l'inconnue $x$ introduite plus tard).
+
+L'organisation du traité de Al-Khwârizmî était déjà malgré tout relativement proche de la manière dont nous élaborons nos mathématiques aujourd'hui : il présente tout d'abord la théorie avec ses objets (nombre, racine ou carré), un vocabulaire spécifique (*al-jabr/al-muqabala*) introduisant une forme particulière de calcul comme extension des opérations arithmétiques aux objets de la théorie, puis des méthodes de résolution sur un mode procédural reflétant l'influence babylonienne, lesquelles sont démontrées *en annexes* par des arguments géométriques reflétant l'influence grecque. Enfin des exemples d'applications de ces méthodes pour des problèmes du quotidien sont fournis dans une seconde partie.
+
+> J’ai rédigé, dans le domaine du calcul par la restauration, un abrégé englobant
+les plus fines et les plus nobles opérations du calcul dont les hommes ont besoin
+pour la répartition de leurs héritages et de leurs donations, pour leurs partages
+et pour leurs jugements, pour leurs transactions commerciales et pour toutes les
+opérations qu’ils ont entre eux, relatives à l’arpentage, à la répartition des eaux de
+rivière, à l’architecture ainsi qu’à d’autres aspects.  [@alkhwarizmi_abrege_calcul]
+
+<!-- Il y a 3 types : les nombres, les racines et le carré de la racine. l'unité dirham. racine cachée sous terre. -->
+
+
+
+
+[^60]: Dont le nom latinisé est à l’origine du mot algorithme.
+[^61]: Que n'avaient pas développé les babyloniens, qui en restaient à une méthode pratique basée sur des exemples numériques, des recettes "algorithmiques" constituées d'une série d'instructions mais sans jamais expliquer pourquoi elles fonctionnent.
+[^62]: Qui a donné lieu à *algèbre*.
+[^63]: Les termes enlevés sont nommés *nâqis*,dont le même mot désigne le membre manquant d'une personne amputée.
+[^64]: Chez Euclide déjà on retrouve dans les propositions 5 et 6 des Éléments cette approche géométrique pour résoudre des équations du second degré.
+
+La seule différence avec nos équations actuelles est que Al-Khwârizmî n'utilise aucun symbolisme, les nombres ne sont pas écrits en chiffres ~~arabes~~ indiens, les inconnues sont elles aussi désignées en toutes lettres, et les symboles $+$, $-$ ou $=$ n'ont pas encore été inventés, il s'agit d'une [algèbre rhétorique](https://fr.wikipedia.org/wiki/Alg%C3%A8bre_rh%C3%A9torique).
+
+<!-- poème d'Ibn Al-Yāsamīn en 1190 [@abdeljaouad_ibn_2015] comme aujourd'hui elles sont rappées [@rapemathematiques_rieka_nodate] -->
+
+<div style="display: flex; justify-content: center;">
+<iframe width="560" height="315" src="https://www.youtube.com/embed/vBwaWRZyIBM?si=NMqtGQeHiRtEuKpX" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+</div>
+
+<!-- #### Le rôle des symboles mathématiques -->
+
+
+
+<!-- > Bien qu'il soit toujours possible, pour répondre à ces questions, de faire appel -->
+<!-- à une épistémologie non historique, il nous semble que le recours à l'histoire des -->
+<!-- idées algébriques peut apporter des renseignements importants. En effet, pendant -->
+<!-- très longtemps, l'algèbre a été dépourvue de symboles. On pourrait même dire -->
+<!-- que l'émergence du langage algébrique, qui trouve son origine au début du XVIe -->
+<!-- siècle ap. J.-C, est une affaire récente. Les premières idées algébriques, d'après les -->
+<!-- documents historiques, remontent au moins à la fin de la première dynastie babylonienne, c'est-à-dire à la fin du XVIIe siècle av. J.-C. Examiner en profondeur l'histoire -->
+<!-- de l'algèbre, surtout dans sa période présymbolique, peut nous permettre de voir -->
+<!-- les premiers pas des idées algébriques. [...] L'histoire de l'algèbre montre en effet que c'est un souci d'efficacité qui a amené les anciens mathématiciens à développer le langage algébrique: il émerge -->
+<!-- comme une abréviation du langage parlé. Par exemple, Diophante a utilisé le -->
+<!-- symbole ς pour désigner l'inconnue car, d'après Heath (1910), c'est une déclinaison de la dernière lettre du mot grec arithmos (ἀριθμός). Les Maestri d'Abaco -->
+<!-- du Moyen Âge italien ont souvent utilisé «co.», à la place du mot cosa (chose), et -->
+<!-- ont écrit «p.» pour désigner le mot «più» (plus). Notre symbole moderne de racine -->
+<!-- carrée $\sqrt{}$ est une dégénération de l'abréviation «r» du mot «racine» (en italien -->
+<!-- «radice») qu'on écrivait au long et qui rendait les textes plus longs. -->
+<!-- Le but du symbolisme était donc d'effectuer les calculs d'une manière plus -->
+<!-- économique. [...] Sans doute, un des moments décisifs, dans l'apprentissage de l'algèbre, est -->
+<!-- celui où l'on arrive à détacher l'objet représenté de sa représentation symbolique. -->
+<!-- En effet, c'est grâce à cette éclosion que le symbole acquiert une autonomie et une -->
+<!-- vie propre. Cela signifie qu'il se produit une rupture avec une façon d'agir et la -->
+<!-- naissance de nouvelles relations entre l'objet et son symbole. Or, ceci est d'autant -->
+<!-- plus difficile à accomplir que (tant au point de vue de notre séquence d'enseignement -->
+<!-- qu'à celui de l'histoire) les premières relations entre l'objet et sa représentation, bâties -->
+<!-- sur une quasi-superposition des deux, ont été fructueuses.  -->
+
+<!-- ![](images/equation-maths-meme-fruits.png) -->
+<!-- Gustave Choquet [@bouleau_dialogues_1994] : -->
+
+
+<!-- > On devine en filigrane mon goût assez marqué pour une géométrisation des -->
+<!-- situations mathématiques. Je pense que ce goût a pour origine — outre la -->
+<!-- structure initiale de mon cerveau — l'empreinte que mon instituteur M. -->
+<!-- Flamand a laissée sur l'enfant que j'étais. Il nous conseillait toujours pour -->
+<!-- résoudre des problèmes élémentaires à deux inconnues — par exemple au -->
+<!-- sujet de canards et de poulets à vendre au marché — non pas d'appliquer -->
+<!-- une recette (ce que nous appelons aujourd'hui un algorithme), mais de -->
+<!-- les interpréter par des segments portés par une ou deux droites parallèles; -->
+<!-- ce schéma n'avait évidemment plus rien de commun avec poules et -->
+<!-- canards. Il m'avait donné le goût de la géométrisation des situations. Aussi lorsqu'au lycée on nous donnait des problèmes concernant les -->
+<!-- trinômes, dépendant ou non d'un paramètre, je commençais, avant tout -->
+<!-- calcul algébrique par tracer le graphe des trinômes en question; je -->
+<!-- considérais le calcul algébrique obligatoire ensuite, comme au mieux une -->
+<!-- vérification, ou tout simplement comme un pensum. -->
+<!-- Ce goût pour la géométrie visuelle m'a suivi toute ma vie; pour moi -->
+<!-- la géométrisation des problèmes et des relations est une méthode -->
+<!-- purificatrice et simplificatrice; j'ai fait tout mon possible pour en -->
+<!-- transmettre le goût à mes étudiants. J'ai écrits peu d'articles nécessitant -->
+<!-- des calculs; s'il le faut je les fais, mais les mettre bout à bout me donne -->
+<!-- beaucoup de mal me fait littéralement souffrir. -->
 
 <!-- > L’algèbre requiert l’industrie imaginative. Et pour cela, elle -->
 <!-- rend l’esprit subtil et le garde de s’apesantir et de devenir -->
@@ -1298,6 +1459,14 @@ En mathématiques, l'obstacle est épistémologique et le saut est conceptuel. L
 <!-- par un petit cube en perspective, ce qui est tout de même -->
 <!-- plus cohérent que le carré chez de la Roche. -->
 
+<!-- Ada Lovelace -->
+
+<!-- #### L'algèbre, un monstre de la civilisation ? -->
+
+
+#### Mal nommer le choses, c'est ajouter au malheur des mathématiques
+
+Pour paraphraser Albert Camus.
 
 > Grothendieck avait le don de choisir des noms marquants et évocateurs pour les nouveaux concepts ; il considérait d’ailleurs l’acte de nommer des objets mathématiques comme faisant partie intégrante de leur découverte, un moyen de les appréhender avant même qu’ils ne soient pleinement compris. L’un de ces termes est « étale » — un mot qui, en français, qualifie l’état de la mer à l’étale, c’est-à-dire au moment où la marée ne monte ni ne descend. À cet instant, la surface de la mer est parfaitement lisse, ce qui évoque la notion d’« espace de revêtement ». Comme Grothendieck l’explique dans *Récoltes et Semailles*, il a choisi le terme « topos » — qui signifie « lieu » en grec — pour suggérer l’idée de « l’objet par excellence » auquel s’applique l’intuition topologique. En parfaite adéquation avec le concept, le mot « topos » renvoie à la notion d’espace la plus fondamentale, la plus primordiale. Quant au terme « motif », il a été choisi pour évoquer les deux sens du mot : un thème récurrent, d’une part, et ce qui suscite une action, d’autre part.
 Le soin que Grothendieck apportait au choix des noms l’amenait à rejeter toute terminologie qu’il jugeait inappropriée : dans *Récoltes et Semailles*, il confie avoir ressenti un « recul intérieur » en entendant pour la première fois l’expression « faisceau pervers ». « Quelle idée de donner un tel nom à un objet mathématique ! » écrit-il. « Ou à toute autre chose ou être vivant, si ce n’est pour qualifier la sévérité d’une personne — car il est évident que, parmi toutes les « choses » de l’univers, nous, les humains, sommes les seuls à qui ce terme puisse jamais s’appliquer ». [@jackson_as_2004]
@@ -1334,7 +1503,15 @@ reconnaître un visage. Et quand l’idée est arrivée en pleine maturité, cen
 suffiront à l’exprimer, à la pleine satisfaction de l’ouvrier en qui elle était née — comme il se
 peut aussi que dix mille pages, longuement travaillées et pesées, n’y suffiront pas.
 
+<!-- langage-image -->
 
+<!-- #### Analogies -->
+
+<!-- > Pour définir une « analogie », objet même des proportions, on disait et écrivait aisément au XVIe siècle en traduction fidèle du grec : A est à B comme C est à D. L’expression se nota selon un déploiement linéaire A : B :: C : D, mais il y eut quelques variations. Nous notons aujourd’hui Image, à la façon dont Leibniz le requérait un peu avant 1700, d’abord sans grand succès auprès de ses pairs, et l’on remarque l’allusion spatiale par la barre de fraction qui dénote un dessus et un dessous6. Cette façon de Leibniz abolit d’autant plus le vocabulaire d’analogie qu’on la transforme aisément sous la forme dite de la règle de trois. Elle individualise une grandeur selon Image. Elle donne le sens du linéaire fonctionnel, et fait apparaître le rapport (ou la raison C/D) comme un opérateur ; elle conserve ainsi un caractère spatial par l’écriture d’un trait horizontal ; elle n’identifie pas un nombre, sinon l’écriture devrait être rendue uniforme à celle des autres lettres qui ne sont justement pas séparées par une barre de fraction. Quel sens voulait-on donner en géométrie élémentaire, et jusqu’au XIXe siècle, lorsqu’on refusa l’écriture superposée des fractions et que l’enfilade linéaire en : et :: resta prépondérante ? Était-ce le maintien d’une tradition dans un bastion géométrique rendu inaccessible aux atteintes du temps ? Voulait-on plutôt ne pas brûler les étapes en laissant sa structure à l’élémentaire, le faisant même reconnaître par une écriture, et donnant à l’algèbre cachée sous le rapport a/B la valeur d’une théorie déjà élaborée7 ? À l’inverse, ne faut-il pas voir une trace de la géométrie sous la forme du théorème de Thalès que Descartes utilise pour définir le produit ou le quotient des grandeurs dans la Géométrie de 1637 ? Son dessin avec les triangles semblables est une autre géométrisation de la règle de trois ; elle a l’inconvénient de ne plus faire apparaître l’invariance de la multiplication si facile à lire sous la forme des fractions Image. En posant ces questions sur la théorie des proportions à titre d’exemple majeur, je n’entends pas déstructurer des textes mathématiques au point de les rendre vains, mais faire saisir que dans la culture ordinaire reste prégnante l’histoire même de l’acculturation mathématique. Cette histoire se retrouve dans la langue sur les quantièmes et les fractions, mais aussi dans leurs difficultés d’apprentissage ; à en ignorer les étapes, ou plutôt les linéaments car il ne convient de parler de progrès qu’en une vision téléologique basée sur notre pratique aujourd’hui, on ne fait que favoriser le mouvement de refus des mathématiques qui n’a que trop tendance à se renouveler. [...] Si l’on veut s’approprier un point de vue historique sur les mathématiques, cessons de penser que les techniques intellectuelles ne touchent que les intellectuels ! Mais cessons aussi bien de dire que l’écriture fractionnaire des proportions n’est qu’un outil sur lequel il n’y a rien à penser, ou que le langage ordinaire n’ait rien à en faire. Le trop long temps d’acculturation des fractions, dont la notation est pourtant si banale, est justement la preuve qu’il y a bien plus qu’on ne le dit sous cette banalisation. -->
+
+<!-- > La question devient celle de discriminer, selon les cas, si l’habitus est le fait anecdotique d’une mode, le signe d’un « pouvoir » de tel ou tel mathématicien, ou la reconnaissance de l’adéquation entre une pensée et son mode d’écriture, quitte à vérifier que cette adéquation est ce qui la rend le plus aisément transmissible en un moment culturel particulier, et qu’elle s’estompe quelquefois avec les restructurations du savoir mathématique, mais aussi d’autres fois se banalise avec l’adoption de ces mathématiques dans la langue ordinaire. [...] L’adéquation particulière qu’une écriture établit avec la signification d’un objet mathématique doit ou peut correspondre au développement d’une mentalité à un moment de l’histoire, en tout cas faire signe d’une connivence, mais il faut également chercher à voir comment l’écriture mathématique travaille en retour à façonner cette mentalité. -->
+
+### Les représentations mentales des mathématicien·ne·s
 
 #### Nos cerveaux sont des boîtes noires
 
@@ -1367,6 +1544,22 @@ Pour Tukey c'est l'exact opposé : ses ressources visuelles et spatiales sont mo
 Cette expérience montre que la réalisation de deux tâches simultanées[^32] est facile si elles sollicitent deux composantes différents (ex : Feynman qui compte verbalement et analyse des formes visuelles). En revanche, elle devient impossible dès que les deux tâches se disputent le même sous-système (ex : Feynman voulant compter et parler, ou Tukey voulant compter et lire). Mais cette expérience montre aussi que **pour réaliser une tâche identique les individus ne vont pas tous user des mêmes mécanismes cognitifs**. La tâche peut ainsi être perçue comme simple avec le bon "logiciel de pensée", et impossible avec un autre. 
 
 [^32]: Vous avez déjà probablement joué à ce jeu où il s'agit de dire à voix haute la couleur des mots sans être induit en erreur par la signification des mots désignant une autre couleur, par exemple : <span style="color: green;">rouge</span>, <span style="color: blue;">vert</span>, <span style="color: red;">jaune</span> ou <span style="color: black;">blanc</span>. L'esprit humain est conditionné pour lire automatiquement. Lire le mot "rouge" demande beaucoup moins d'efforts cognitif que de nommer la couleur de l'encre. L'information textuelle ("rouge", phonologique que la voix intérieure prononce) arrive donc plus vite à votre conscience que l'information visuelle ("vert", traitée par le calepin visuel). Pour réussir l'exercice (dire "vert" pour <span style="color: green;">rouge</span>), votre administrateur central doit intervenir comme un régulateur de trafic en inhibant activement la réponse automatique et dominante poussée par la boucle phonologique (dire "rouge"), et rediriger l'attention et les ressources cognitives vers le calepin visuospatial pour isoler la couleur de l'encre. Cet effort mental augmente le temps de réaction (*effet Stroop*). Si l'anecdote de Feynman montre les limites de stockage et d'indépendance de la boucle phonologique et du calepin visuospatial, l'effet Stroop montre les limites de l'administrateur central qui fatigue lors d'un conflit d'informations à gérer.
+
+Le fait de ne pas avoir accès à ce qui se passe dans la tête des scientifiques est une des difficultés pour "voir" pourquoi tel ou tel concept fait sens et "résonne" chez eux. Par exemple, le concept de distribution élaboré par Laurent Schwartz, est né de représentations physiques associées à des charges ponctuelles, répartition de charges, dipôles, etc, dont le nom n'est pas choisi au hasard puisqu'il est lié à l'idée distribuer une grandeur sur un espace, éventuellement de manière très irrégulière, voire singulière. Une distribution permet donc de décrire comment une quantité est répartie dans l'espace sans nécessairement lui attribuer une valeur en chaque point. Il y a donc une image "floue" d'un nuage de points dont on ne peut pas prélever la valeur ponctuellement mais obtenir une "moyenne locale" (ce que font les dispositifs de mesures physiques). Laurent Schwartz a ensuite développé toute la théorie mathématique des distributions permettant de manipuler rigoureusement ces objets abstrait [@bouleau_dialogues_1994] :
+
+> N. B. Une distribution, c'est maintenant un élément du dual de
+l'espace des fonctions indéfiniment dérivables à support compact, ce n'est
+plus une répartition de charges électriques ...
+L. S. On n'a plus besoin de les penser comme ça maintenant. Je
+manie les distributions mais je ne sais pas très bien comment je me les
+représente, lorsque j'essaye de voir une distribution j'imagine une
+fonction un peu grisâtre.  
+
+Ce qui est amusant c'est que l'inventeur de la théorie reconnaît lui-même que, bien qu’il manipule les distributions avec rigueur, il n’en a pas une représentation mentale claire et nette, il conserve en arrière plan une intuition de ce flou sous la forme d'une "fonction un peu grisâtre", pour imaginer l'effet ressenti de cet objet abstrait qui agit sur une fonction test. Tout comme Feynman tâchait de communiquer la manière qu'il avait de se représenter des entités physiques aussi insaisissables que les atomes, Schwartz donne ici un aperçu de l'image mentale qu'il se fait de son propre concept, montrant que même les plus grands ne "voient" pas toujours les objets abstraits qu’ils manipulent, ils les comprennent autrement. On peut finir par développer une familiarité opératoire avec des objets sans forcément les visualiser, comme c'est typiquement le cas avec la mécanique quantique, avec la célèbre formule *Shut up and calculate !* [@mermin_could_2004].
+
+<!-- #### Moment Eureka insight -->
+
+
 
 <!-- #### Psychologie de l'invention dans le domaine mathématique -->
 
@@ -1438,6 +1631,8 @@ Cette expérience montre que la réalisation de deux tâches simultanées[^32] e
 <!-- à mettre la main à la truelle pour aménager une cave ou un grenier, surélever un étage, voire -->
 <!-- même, au besoin, adjoindre aux murs quelque nouvelle dépendance aux modestes proportions. Sans être bâtisseur dans l’âme, souvent pourtant il regarde avec un œil de sympathie, ou tout au moins sans inquiétude ni réprobation secrètes, tel autre qui avait partagé -->
 <!-- avec lui le même logis, et que voilà trimer à rassembler poutres et pierres dans quelque cambrousse impossible, avec les airs d’un qui y verrait déjà un palais... -->
+
+<!-- dilemme exploration exploitation : https://share.google/aimode/eL2LVODgS8uUPedTS + https://share.google/aimode/vZdQ0umcWX5mvQ8f0 + https://share.google/aimode/CgSAqSFu9vWQoSFGY + https://arxiv.org/html/2312.10476v1/  -->
 
 <!-- <div style="display: flex; justify-content: center;"> -->
 <!-- <iframe width="560" height="315" -->
@@ -1525,7 +1720,7 @@ que ce soit explicitement ou entre les lignes, cela se manifeste par un sentimen
 
 Dans leur livre, [@duminil-copin_autre_2026] nous montrent trois instances des travaux de Galois, la première étant le manuscrit original écrit de la main de Galois, la seconde un cours contemporain présentant ces résultats, et la troisième un programme `Lean` (un assistant de preuve) vérifiant informatiquement la démonstration. Ce qui saute aux yeux, c'est que ces régimes de preuves distincs ont différents degré de formalisation. Le manuscrit de Galois fait la part belle au mouvement des idées, mais serait considéré avec nos standards actuels comme insuffisamment rigoureux pour être publiés en l'état dans une revue. Le cours ménage à la fois un contenu plus formel et des explications en langage naturel, tandis que le code `Lean` est parfaitement rigoureux mais difficile à lire pour un humain. Un bon article de recherche devrait idéalement fournir un code `Lean` pour assurer l'exactitude de la preuve et par ailleurs décrire dans un langage semi-formel (mêlant symbolisme mathématique et langage naturel) les idées et intuitions derrière les formules afin de viser une compréhension profonde des résultats. 
 
-En lisant encore trop souvent des articles dont la lourdeur du formalisme et des aspects techniques éclipsent les idées maîtresses et intuitions ayant guidées ces travaux, j'en viens parfois à regretter le style littéraire de mathématiciens comme Blaise Pascal. Ce qui est paradoxal, car François Viète et René Descartes[^46], en systématisant l'écriture symbolique, avaient précisément pour ambition de libérer l'esprit du carcan de la langue naturelle[^47] et de créer une sorte de "caractéristique universelle" ayant l'avantage 1) d'éviter les barrières linguistiques, 2) de soulager la mémoire de travail et 3) d'automatiser le calcul. Ces outils créés pour simplifier et universaliser ont fini par représenter, pour beaucoup, le sommet de l'abstraction et de l'exclusion. Au lieu de voir l'algèbre comme une sténographie de la pensée, les élèves la perçoivent souvent comme un dialecte abscon, qui coupe le cordon avec le récit et l'intuition verbale.
+En lisant encore trop souvent des articles dont la lourdeur du formalisme et des aspects techniques éclipsent les idées maîtresses et intuitions ayant guidées ces travaux, j'en viens parfois à regretter le style littéraire de mathématiciens comme Blaise Pascal. Ce qui est paradoxal, car François Viète et René Descartes[^46], en systématisant l'écriture symbolique, avaient comme on l'a vu pour ambition de libérer l'esprit du carcan de la langue naturelle[^47] et de créer une sorte de "caractéristique universelle" ayant l'avantage 1) d'éviter les barrières linguistiques, 2) de soulager la mémoire de travail et 3) d'automatiser le calcul. Ces outils créés pour simplifier et universaliser ont fini par représenter, pour beaucoup, le sommet de l'abstraction et de l'exclusion. Au lieu de voir l'algèbre comme une sténographie de la pensée, les élèves la perçoivent souvent comme un dialecte abscon, qui coupe le cordon avec le récit et l'intuition verbale.
 
 [^46]: Qui écrivit le discours de la méthode directement en français (appelé à l’époque la "langue vulgaire"), et non en latin (la langue vernaculaire des savants) afin de rendre la vérité accessible au plus grand nombre, et pas seulement à ceux qui maitrisaient le latin.
 
@@ -1580,7 +1775,45 @@ Bien que [@dieudonne_devons-nous_1974] se soit défendu de vouloir éliminer la 
 
 > Lorsque je réfléchis à la curieuse répugnance de Thom et de nombre de ses collègues de l'enseignement supérieur à abandonner l'enseignement traditionnel des mathématiques dans les écoles secondaires, même s'ils se rendent compte qu'il manque à la fois de rigueur et d'utilité, je pense qu'elle provient d'un sentiment instinctif que si les mathématiques "modernes" sont mal enseignées, on aurait des résultats encore plus mauvais. Malheureusement, il y a de nombreux exemples montrant que leurs craintes ne sont pas sans fondement. Si déjà de nombreux enseignants à l'université ont une déplorable tendance à développer l'abstraction aux dépens de l'intuition, on ne doit pas être extrêmement surpris par le fait que les enseignants du second degré, qui n'ont pas la possibilité de saisir la motivation profonde de l'introduction des nouveaux concepts en mathématiques, s'attachent à la lettre des nouveaux programmes plutôt qu'à leur esprit. Tout comme leurs collègues de l'université, ils ont également découvert qu'il est beaucoup plus facile d'enseigner à manipuler des concepts abstraits, même à de jeunes enfants, plutôt que de leur faire saisir les réalités que cachent ces abstractions. D'où leur engouement pour la logique en particulier - et l'importance anormale qu'ils ont tendance à lui accorder dans leur enseignement.
 
-L'histoire donnera en grande partie raison aux critiques de Thom puisque les programmes suivants réhabiliteront une approche plus géométrique, concrète et progressive. [@legrand_elementaire_2019] suggéra que le style bourbakiste et euclidien étaient les deux faces d'une même pièce :
+Gustave Choquet y vit clairement :
+
+> Une attaque contre la géométrie et le recours à l’intuition ; on a dit aux enseignants qu’ils étaient des minables s’ils étudiaient les triangles, que l’algèbre linéaire remplaçait toute l’ancienne géométrie […]. Le résultat est tel que, sans une saine réaction de la base, [… ] la génération actuelle ne… [sera préparée] ni à la recherche mathématique, ni à l’utilisation des mathématiques dans la technique ou les sciences expérimentales… 
+
+L'histoire donnera en grande partie raison aux critiques de Thom puisque les programmes suivants réhabiliteront une approche plus géométrique, concrète et progressive. 
+
+> Dès 1972, avec
+la mise en place du nouveau programme de
+quatrième, l’esprit même des mathématiques
+modernes commence à être attaqué. La critique, n’est plus limitée à quelques réfractaires
+de la première heure et commence à se
+généraliser auprès des scientifiques, du public,
+de la presse. De toutes parts on condamne l’abstraction à outrance, la lourdeur des nouveaux programmes et leur dogmatisme. au
+sein de l’aPMEP même, des voix s’élèvent
+contre la réforme telle qu’elle a été mise en
+place. henry bareil (président de l’association et promoteur de la réforme) réclame « une pause ». En 1974, Pierre Samuel, un
+des pionniers de la réforme, publie dans un
+des bulletins de l’aPMEP un appel à « une
+détente » et Dieudonné lui-même, se demande si l’on doit encore enseigner les mathématiques modernes 32
+. il faut dire que les
+manuels scolaires ont donné une publicité
+considérable et déformée à ces mathématiques nouvelles, ils en offrent un reflet caricatural, celui d’un édifice construit de
+manière interne sans rapport au réel, où le
+maniement du vocabulaire occupe une place
+considérable. Si les cours de l’aPM avaient
+pu prendre racine chez les enseignants dans
+un savoir déjà construit, la situation est tout
+autre avec de jeunes élèves et l’adaptation
+consiste surtout en la mise en place d’un
+langage abstrait qui tourne sur lui-même,
+introduit par des activités pseudo-concrètes,
+quelquefois à la limite de l’absurdité. L’effet
+de sélection discriminante par l’aptitude à
+s’exprimer est redoublé et le contenu scientifique n’est pas assimilé, enseignants et
+élèves sont dépassés.
+La réforme est réaménagée puis assez
+vite abandonnée. 
+
+Si le groupe Bourbaki lui-même s'est parfois désolidarisé ou a émis des réserves sur l'application de ces idées à l'école, certains de ses zélateurs (ardents partisans au sein de l'Éducation nationale et des instituts de formation des maîtres) ont poussé le formalisme jusqu’à l’extrême. Le ver était-il dans le fruit ? [@legrand_elementaire_2019] suggéra que le style bourbakiste et euclidien étaient en réalité les deux faces d'une même pièce :
 
 > Les premières pages des Éléments : ceux-ci débutent en fanfare par l’accumulation de trente-cinq définitions. En outre, Euclide ne dit jamais où il va ni pourquoi il procède comme il le fait. 
 Paradoxalement, la réforme des « mathématiques modernes » qu’il appelait de ses vœux fut un retour aux ambitions et aux méthodes d’Euclide : construire la géométrie sur des bases irréprochables, quitte à sacrifier l’intelligibilité immédiate et même l’intelligibilité tout court (définition de la droite comme un ensemble muni d’un lot de bijections ad hoc, définition d’un vecteur comme classe d’équivalence de bipoints, définition d’un angle comme classe d’équivalence de couples de demi-droites, etc.). N’oublions pas en outre que Dieudonné était l’un des membres les plus actifs du groupe Bourbaki, dont l’œuvre majeure porte le titre d’Éléments de mathématique et adopte le même type de plan qu’Euclide : pour chaque livre du traité une liste de définitions suivie d’un chapelet de théorème.
@@ -1605,14 +1838,35 @@ Dans le style déductiviste toute proposition est vraie, toute inférence
 valide. Les mathématiques sont présentées comme un ensemble toujours .plus
 vaste de vérités éternelles et immuables. Contre-exemples, réfutations, critiques
 ne peuvent y pénétrer. L'exposé se donne des airs de certitude en commençant
-par des définitions déguisées, issues des preuves e à l'épreuve des monstres, et
+par des définitions déguisées, issues des preuves et à l'épreuve des monstres, et
 par le théorème dans sa forme définitive, faisant disparaître la conjecture
 primitive, les réfutations et la critique de la preuve. Le style déductiviste cache la lutte, dissimule l'aventure. L'histoire toute entière disparaît. Les tentatives
 successives de formulation du théorème au cours de la procédure de preuve sont
 vouées à l'oubli cependant que le résultat final est exalté, élevé à une infaillibilité
 sacrée.
 
-Nous reviendrons dans un instant sur "L'échaufaudage conceptuel gommé". Avant cela reprenons le réquisitoire de [@thom_mathematiques_1970] accusant la réforme d'être psychologiquement nuisible pour l'enfant, qui a besoin de manipuler le concret et le spatial avant d'aborder le symbolique. Introduire les ensembles ou la logique formelle trop tôt est un contresens : la rigueur formelle n'est pas source de découverte, elle n'est là que pour valider ce que l'intuition a deviné.
+Même son de cloche chez Arnaud Denjoy :
+
+> Une école mathématique française jouissant d’une notoriété universelle, se rassemble sous les enseignes [...] d’un chef mythique, N. Bourbaki. Ce personnage [..] ressuscite en lui certaines des antinomies paradoxales qu’il se flatte d’avoir balayées des cerveaux mathématiques […]. L’axiomatisation des théories mathématiques parvenue à une maturité suffisante, tel est le principe de Bourbaki. Axiomatiser, c’est faire le tableau complet des hypothèses nécessaires à l’édification logique déductive de la dite théorie. C’est ensuite, ce niveau une fois atteint, effacer toutes les notions imagées qui soutenaient la pensée du chercheur dans son travail de découverte. Cette rupture avec la source des intuitions originelles, est une nécessité fondamentale pour le bourbakiste […]. Le symbolisme mathématique peut, dans une brève période, rendre aisée une vaste synthèse des théories connues, plus ou moins développées. Mais pour acquérir de nouvelles notions fécondes, il faudra faire éclater ces moules par le recours direct aux réalités, qui ne se laisseront jamais embrasser toutes dans un système clos de formes perpétuellement adéquates.
+
+<div style="display: flex; justify-content: center;">
+<iframe width="560" height="315"
+src="https://www.youtube.com/embed/zhKLvz4xc0s?si=m-ei4_YymLMTqwEt"
+title="YouTube video player"
+frameborder="0"
+allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+allowfullscreen></iframe>
+</div>
+
+<details>
+  <summary>Quel est l'héritage de Bourbaki ?</summary>
+  
+  Le groupe Bourbaki, c'était un peu le cercle des mathématiciens disparus. Des jeunes qui ont décidé, sous l'impulsion d'André Weil, de *mettre de l'ordre dans les mathématiques* (dixit Dieudonné) en les modernisant de fond en comble et à visée d'unité – comme l'avait fait Euclide en son temps – en s'appuyant sur la théorie des ensembles et les structures algébriques. Une exigence de rigueur dans la conduite des preuves, de construction solide d'un édifice mathématique cohérent, sous l'influence formaliste de l'école allemande dirigée par Hilbert. C'était une entreprise encyclopédique extrêmement ambitieuse, à laquelle se sont consacrés les éminents mathématiciens du groupe, oeuvrant pour une sorte de service public international, qui plus est sous couvert d'anonymat ! *Pour l'honneur de l'esprit huùmain*, comme disait le modeste Dieudonné. Un travail colossal, rigoureux et ambitieux scientifiquement sur le versant public; et de l'humour, de la joie et l'auto-dérision sur le versant privé. Les séminaires Bourbaki ont aussi contribué au rayonnement international du groupe, présentant des travaux importants et attirant de partout nombre de mathématiciens.
+La réforme des "maths modernes" s'est réclamée de Bourbaki, bien que le groupe n’y ait pas été pour grand chose, s'il a joué un rôle c'est indirectement par l'influence qu'il exerça sur les esprits. 
+</details>
+
+
+Nous reviendrons dans un instant sur "L'échaufaudage conceptuel gommé". Avant cela reprenons le réquisitoire de [@thom_mathematiques_1970] accusant la réforme d'être psychologiquement nuisible pour l'enfant, qui a besoin de manipuler le concret et le spatial avant d'aborder le symbolique. Introduire les ensembles ou la logique formelle trop tôt est un contresens, la rigueur formelle n'est pas source de découverte, elle n'est là que pour valider ce que l'intuition a deviné.
 
 > Ce serait en tout cas une erreur considérable que de croire
 faciliter l’acquisition des mathématiques en remplaçant la géométrie par des
@@ -1649,11 +1903,11 @@ Dans son livre, [@longo2023cauchemar] fait le récit de ce qui selon lui représ
   
 </details>
 
-Ce qui est formidable, c'est que cette invention spéculative au coeur de la géométrie n'était pas étrangère des problèmes concrets de l'époque, puisque c'est cette même géométrie qui permis de cartographier le ciel, de calculer le mouvement des planètes, de prédire les éclipses, de s'orienter en mer, de construire des cathédrales, calculer la taille de parcelles agricoles, et même de mesurer la circonférence de la Terre[^57] !, 
+Ce qui est formidable, c'est que cette invention spéculative au cœur de la géométrie n'était pas étrangère des problèmes concrets de l'époque, puisque c'est cette même géométrie qui permis de cartographier le ciel, de calculer le mouvement des planètes, de prédire les éclipses, de s'orienter en mer, de construire des cathédrales, calculer la taille de parcelles agricoles, et même de mesurer la circonférence de la Terre[^57] !, 
 
 [^57]: C'est d'ailleurs l'étymologie du mot [géométrie](https://fr.wiktionary.org/wiki/g%C3%A9om%C3%A9trie).
 
-Ce dialogue entre les concepts et le réel, entre ce qui "relie" la ligne sans épaisseur et la corde tendue (bien réelle) dont Hadamard dit qu'elle donne l'image de la première (ou bien le contraire), est probablement ce qui m'a motivé à travailler pendant ma thèse sur la super-résolution de lignes [@polisanoConvex2019][^56]. Le pont entre le continu et le discret m'a toujours intéressé. Et ce pont, est une limite. La ligne euclidienne est un bord, un passage à la limite où l'épaisseur tend vers 0.  Elle naît d'un geste : celui du premier géomètre traçant sur le sable une trajectoire continue, que le langage permet ensuite d'énoncer ("cette ligne est sans épaisseur") et que l'écriture fige. C'est dans ce va-et-vient entre la trace et le langage que la notion de bord prend son sens mathématique et a permis de développer des méthodes de calcul de surfaces. Ce geste constitutif est également au cœur de la démonstration. Par exemple Le théorème 1 du livre I d'Euclide construit un triangle équilatéral en traçant deux cercles centrés sur les extrémités d'un segment, dont l'intersection produit un point, et l'on "voit" que ce point existe parce que le tracé est continu. 
+Ce dialogue entre les concepts et le réel, entre ce qui "relie" la ligne sans épaisseur et la corde tendue (bien réelle) dont Hadamard dit qu'elle donne l'image de la première (ou bien le contraire), est probablement ce qui m'a motivé à travailler pendant ma thèse sur la super-résolution de lignes [@polisanoConvex2019][^56]. Le pont entre le continu et le discret m'a toujours intéressé. Et ce pont, est une limite. La ligne euclidienne est un bord, un passage à la limite où l'épaisseur tend vers 0.  Elle naît d'un geste, celui du premier géomètre traçant sur le sable une trajectoire continue, que le langage permet ensuite d'énoncer ("cette ligne est sans épaisseur") et que l'écriture fige. C'est dans ce va-et-vient entre la trace et le langage que la notion de bord prend son sens mathématique et a permis de développer des méthodes de calcul de surfaces. Ce geste constitutif est également au cœur de la démonstration. Par exemple Le théorème 1 du livre I d'Euclide construit un triangle équilatéral en traçant deux cercles centrés sur les extrémités d'un segment, dont l'intersection produit un point, et l'on "voit" que ce point existe parce que le tracé est continu. 
 
 [^56]: Que j'ai par la suite améliorée et simplifiée dans cet autre article [@polisanoGridless2024].
 
@@ -1675,7 +1929,7 @@ La ligne et le point, c'est un peu comme le [paradoxe de l'oeuf et de la poule](
 [^58]: Je me souviens de mon professeur de mathématique en 4ème nous demander si la pointe de craie qu'il venait de faire au tableau était véritablement *un point*.
 
 
-> L'étude du cerveau montre que celui-ci impose des bords aux objets, mais surtout l'organisation du monde en lignes continues relève des gestes primaires de l'organisme, de la boucle constitutive rétention-protension : on pratique un « recollement» entre la trajectoire retenue par la mémoire et celle qui est prévue, précédée d'une saccade anticipatrice. [...] Le prédateur qui est en nous a développé un système complexe de prévisions préconscientes, matérialisées dans des saccades oculaires qui précèdent la proie, anticipent sa trajectoire'. Les joueurs de tennis le savent très bien: ils doivent intégrer dans un circuit cérébral et corporel rapide la vision, la prévision et l'action qui leur permettent d'allonger le bras vers le bon endroit avant que la balle n'arrive. La fuite aussi demande une prévision de la trajectoire du prédateur : il faut l'anticiper pour se sauver à temps. [...] La continuité du mouvement devient ensuite un objet mathématique : la trajectoire en tant que ligne primordiale, continue car résultat d'un suivi et d'un recollement fait à partir du tout premier cortex visuel. Mais ces structures biologiques, neuronales en réalité, ne contiennent pas déjà les concepts de la ligne et du bord : elles ne sont que des conditions de possibilité d'un rapport primaire au monde que le langage, le dessin et l'écriture organisent conceptuellement à partir d'un geste - le suivi dans le continu du mouvement d’une proie et le tracé des bords de figures sur un rocher précèdent le concept, le rendent possible, mais ne le déterminent pas et peuvent encore moins être identifiés au concept.
+> L'étude du cerveau montre que celui-ci impose des bords aux objets, mais surtout l'organisation du monde en lignes continues relève des gestes primaires de l'organisme, de la boucle constitutive rétention-protension : on pratique un « recollement» entre la trajectoire retenue par la mémoire et celle qui est prévue, précédée d'une saccade anticipatrice. [...] Le prédateur qui est en nous a développé un système complexe de prévisions préconscientes, matérialisées dans des saccades oculaires qui précèdent la proie, anticipent sa trajectoire. Les joueurs de tennis le savent très bien : ils doivent intégrer dans un circuit cérébral et corporel rapide la vision, la prévision et l'action qui leur permettent d'allonger le bras vers le bon endroit avant que la balle n'arrive. La fuite aussi demande une prévision de la trajectoire du prédateur : il faut l'anticiper pour se sauver à temps. [...] La continuité du mouvement devient ensuite un objet mathématique : la trajectoire en tant que ligne primordiale, continue car résultat d'un suivi et d'un recollement fait à partir du tout premier cortex visuel. Mais ces structures biologiques, neuronales en réalité, ne contiennent pas déjà les concepts de la ligne et du bord : elles ne sont que des conditions de possibilité d'un rapport primaire au monde que le langage, le dessin et l'écriture organisent conceptuellement à partir d'un geste - le suivi dans le continu du mouvement d’une proie et le tracé des bords de figures sur un rocher précèdent le concept, le rendent possible, mais ne le déterminent pas et peuvent encore moins être identifiés au concept.
 
 On retrouve ici la dialectique décrite par Grothendieck entre l'image informe et le langage qui lui donne forme. La logique et la déduction restent nécessaires à la rigueur de la preuve, mais le sens réside d'abord dans l'invention du concept par ce geste transgressif : la ligne sans épaisseur. Le rêve formaliste d'une transparence totale, où toute notion serait distillée dans un langage entièrement explicite, se heurte à cet enracinement des mathématiques dans une pratique historique du sens. Le prix à payer pour que le texte mathématique soit compréhensible par un humain est une "rigueur informelle", un jeu inévitable d'ambiguïtés qui évoquent, tout en restant l'expression d'une construction rigoureuse. [@thom_mathematiques_1970] disait à ce propos :
 
@@ -1698,6 +1952,8 @@ voilée dans l’informulé.
 <!-- ::: -->
 
 <!-- Quelques traits suffisent à reconnaître de quels présidents il s'agit -->
+
+<!-- Animus vs anima : https://share.google/aimode/JrcjdlCSgAGowujoS  -->
 
 <!-- #### Conception de la rigueur -->
 
@@ -1745,6 +2001,8 @@ voilée dans l’informulé.
 <!-- cette rigueur ou cette innocence (innées en l’un et l’autre), mais un respect, une revalorisation -->
 <!-- tacite pour cette chose communément rejetée. -->
 
+<!-- Pour Simone, cependant, l'objectif principal de l'enseignement des mathématiques était de développer la vertu de l'attention. Les mathématiques nous confrontent à nos erreurs, et la contemplation de ces insuffisances met en avant la capacité de se concentrer sur une chose, à l'exclusion de tout le reste. En tant que professeur de mathématiques, je vois souvent des étudiants serrer les dents et froncer les sourcils, ne développant qu'un mal de tête et du ressentiment. Selon Simone, cependant, la véritable attention découle de la joie et du désir. Nous tenons nos connaissances à la légère et attendons avec une pensée détachée que la lumière arrive. -->
+
 
 <!-- ### La pulsation mathématique -->
 
@@ -1779,7 +2037,7 @@ N'est pas Grothendieck qui veut. Beaucoup d'élèves ont eu cette relation patho
 > En devenant rigoureuse, la Science mathématique prend un caractère artificiel qui frappera tout le monde ; elle oublie ses origines historiques ; on voit comment les questions peuvent se résoudre, on ne voit plus comment et pourquoi elles se posent. [@poincare_valeur_2005]
 
 > Or, pour comprendre une théorie, il ne suffit pas de constater que le chemin que l’on a suivi n’est pas coupé par un obstacle, il faut se rendre compte des raisons qui l’ont fait choisir. Pourra-t-on donc jamais dire qu’on comprend une théorie si on veut lui donner d’emblée sa forme définitive, celle que la logique impeccable lui impose, sans qu’il reste aucune trace des tâtonnements qui y ont conduit
-? Non, on ne la comprendra pas réellement, on ne pourra même la retenir, ou on ne la retiendra qu’à force de l’apprendre par coeur. [@poincare_logique_1889]
+? Non, on ne la comprendra pas réellement, on ne pourra même la retenir, ou on ne la retiendra qu’à force de l’apprendre par cœur. [@poincare_logique_1889]
 
 Et s'il fallait réintroduire ces éléments dans l'enseignement des mathématiques pour en donner le goût aux élèves ? Prendre le contrepied de l'[aphorisme de Gauss](https://accromath.uqam.ca/2015/03/confidences-darchimede-ou-le-mai%CC%82tre-geometre-divulgue-un-joli-truc-du-metier-de-son-cru/) selon lequel *Quand un bel édifice est achevé, on ne doit pas y lire ce que fut l’échafaudage*.      Et même peut-être dans le monde de la recherche lui-même ? 
 
@@ -1850,7 +2108,7 @@ Voyons à présent une tentative de mise en pratique, de manière décomplexée,
 ### Maths en jeans
 
 Dans cette émission France culture [Éducation : échec et maths ?
-](https://www.radiofrance.fr/franceculture/podcasts/la-science-cqfd/education-echec-et-maths-3258879), à partir de 40min20s, une immersion au coeur du dispositif [MATh.en.JEANS](https://www.mathenjeans.fr/)[^24] :
+](https://www.radiofrance.fr/franceculture/podcasts/la-science-cqfd/education-echec-et-maths-3258879), à partir de 40min20s, une immersion au cœur du dispositif [MATh.en.JEANS](https://www.mathenjeans.fr/)[^24] :
 
 [^24]: L'acronyme de l'association signifie "**M**éthode d'**A**pprentissage des **Th**éories mathématiques **en J**umelant des **É**tablissements pour une **A**pproche **N**ouvelle du **S**avoir". MATh.en.JEANS est d’abord une méthode qui, depuis 1989, vise à faire vivre les mathématiques par les jeunes, selon les principes de la recherche mathématique.
 
@@ -1887,9 +2145,9 @@ La pratique par le jeu [@harroche_pratique_2018] est également une formidable p
 Je ne sais pas dans quelle mesure ces dispositifs alternatifs peuvent être intégrés dans les programmes scolaire, mais si l'on veut modifier la perception des mathématiques, nous devons d'une manière ou d'une autre *faire des mathématiques* non pas autrement mais *comme* des  mathématicien.ne.s en herbe.
 
 
-<!-- Paradoxes et analogies -->
+<!-- de la contradiction et des paradoxes -->
 
-
+<!-- Suspendre le sens à la technique ? -->
 
 <!-- **Démystifier l'Abstraction vs. concret** -->
 
@@ -1928,6 +2186,17 @@ Je ne sais pas dans quelle mesure ces dispositifs alternatifs peuvent être int�
 <!-- À propos de la beauté,  -->
 
 <!-- > J'ai un ami artiste qui a parfois des opinions que je ne partage pas vraiment. Il me montre une fleur et dit : « Regarde comme elle est belle ! » et je suis d'accord. Puis il ajoute : « Moi, en tant qu'artiste, je vois bien sa beauté, mais toi, en tant que scientifique, tu la disséques et elle devient ennuyeuse. » Je le trouve un peu farfelu. D'abord, la beauté qu'il perçoit est accessible à tous, et à moi aussi, je crois… Je peux apprécier la beauté d'une fleur. En même temps, j'en perçois bien plus que lui. J'imagine les cellules qui la composent, les mécanismes complexes qui s'y déroulent, lesquels recèlent eux aussi une beauté. Je veux dire, la beauté ne se limite pas à cette échelle, à un centimètre ; elle se manifeste également à des échelles plus petites, dans la structure interne, dans les processus qui la composent. Le fait que les couleurs de la fleur aient évolué pour attirer les insectes pollinisateurs est fascinant ; cela signifie que les insectes sont capables de percevoir les couleurs. Cela soulève une question : ce sens esthétique existe-t-il aussi chez les formes inférieures ? Pourquoi est-ce esthétique ? Autant de questions passionnantes auxquelles la science ne fait qu'ajouter à l'émerveillement, au mystère et à la fascination que suscite une fleur. Elle ne fait qu'enrichir. Je ne vois pas comment elle pourrait en altérer la beauté. -->
+
+<!-- Mathématiques une aventure humaine et vivant -->
+
+<!-- Théorème vivant -->
+<!-- Théorème du perroquet -->
+<!-- Duel épique Tartaglia -->
+<!-- Dans une lettre à un collègue, elle a décrit ses élèves comme ayant du mal parce qu'ils « considéraient les différentes sciences comme des compilations de connaissances découpées et séchées ». Comme André, Simone considérait la capacité de motiver les étudiants comme la clé d'un bon enseignement. Elle a enseigné les mathématiques en tant que matière intégrée à la culture, en mettant l'accent sur des thèmes historiques généraux. Même les étudiants qui étaient « les plus ignorants en science » ont suivi ses conférences avec un « intérêt passionné ». -->
+
+
+
+<!-- Maryam <iframe width="560" height="315" src="https://video.arnes.si/en/embed/m1077l6yc4bb" frameborder="0" webkitallowfullscreen="" mozallowfullscreen="" allowfullscreen=""></iframe> -->
 
 
 <!-- créative citation Hilbert -->

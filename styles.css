@@ -48,3 +48,7 @@ blockquote strong {
 .carousel-control-next-icon:hover {
     background-color: rgba(0, 0, 0, 0.8); /* Plus foncé au survol */
 }
+
+figcaption {
+    text-align: center;
+}
