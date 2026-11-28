@@ -677,7 +677,7 @@ Il y a une [Libido sciendi](https://books.openedition.org/enseditions/24353?lang
 
 > Le plaisir de la découverte des maths dure plus longtemps que le plaisir sexuel. C'est quelque chose qu'on peut expérimenter très tôt, le fait que comprendre vient avec un éblouissement et le plaisir de voir tous les arguments qui s'enchaînent.
 
-Laurent Schwartz décrit une expérience similaire [@bouleau_dialogues_1994] :
+Bon je trouve la comparaison un peu exagérée, mais peut-être est-ce seulement parce que je ne suis pas assez bon mathématicien, Laurent Schwartz décrivant une expérience similaire [@bouleau_dialogues_1994] :
 
 > J'ai plaisir à sécher parce que l'organisme se tend d'une manière telle qu'**on en ressent presqu'une jouissance physique**. On sent qu'on avance. On sent qu'on ne trouve pas ce qu'on veut mais qu'on avance. Je me dis ce soir j'en saurai plus que ce matin. Cette question d'avance c'est un peu comme quelqu'un qui monte une montagne si tu veux. Je n'éprouve pas le désir de faire l'aiguille verte par une face plutôt que par une autre, je ne cherche pas spécialement la tension. Mais si je veux quelque chose, alors j'y mets de la tension, ce moment là est une jouissance.
 
@@ -685,7 +685,7 @@ Enfin pour rester dans le thème et terminer sur l'utilité je citerais [Richard
 
 > Science is like sex: sometimes something useful comes out, but that is not the reason we are doing it. 
 
-[@nordon_bloc-notes_2007] nous fournira quant à lui une conclusion à la [Wittgenstein](https://fr.wikipedia.org/wiki/Ludwig_Wittgenstein) (*"Ce dont on ne peut parler, il faut le taire"*) :
+[@nordon_bloc-notes_2007] nous fournira quant à lui une conclusion humoristique à la [Wittgenstein](https://fr.wikipedia.org/wiki/Ludwig_Wittgenstein) (*"Ce dont on ne peut parler, il faut le taire"*) :
 
 ![](images/didier-nordon-2007.png)
 
@@ -986,7 +986,7 @@ Nous n'allons pas poser cent fois de suite la même question stupide mais une qu
 
 Dans les années 1780, un instituteur donna à ses élèves la tâche fastidieuse de calculer la somme des 100 premiers entiers. Celui-ci pensait ainsi avoir la paix pendant un moment, mais un jeune élève donna presque aussitôt la réponse : $$1 + 2 + 3 + ... + 98 + 99 + 100 = {\color{red}5 050}.$$ Ce petit malin n'était autre que [Carl Friedrich Gauss](https://fr.wikipedia.org/wiki/Carl_Friedrich_Gauss), qui allait devenir l'un des plus grands mathématiciens de tous les temps. Gauss n'était pas un génie du calcul mental. Il avait une intuition plus profonde. L'idée est d'écrire la suite deux fois, une fois dans l'ordre et une fois à l'envers : $$S=1 + 2 + 3 + ... + 98 + 99 + 100$$ $$S = 100 + 99 + 98 + ... + 3 + 2 + 1$$  puis d'additionner les éléments correspondants. Par ce groupement, on obtient 100 paquets de 101, soit un total de $100\times 101=10 100$. Et puisque la suite originale a été dupliquée, il faut diviser le total par 2, ce qui donne le résultat de 5050. 
 
-La formule pour la somme des nombres de 1 à $n$ est $\color{red}\frac{n (n + 1)}{2}$.
+La formule pour la somme des nombres de 1 à $n$ est ainsi $\color{red}\frac{n (n + 1)}{2}$.
 
 <div style="display: flex; justify-content: center;">
 <iframe width="315" height="560"
@@ -1003,7 +1003,7 @@ La première fois que j'ai pris connaissance de cette anecdote, au cours de mon 
 
 > Mais je crains que la répétition constante de ce genre d'histoires ne donne l'impression que les mathématiques sont un jeu réservé à ceux qui, tout au long de leur vie, font preuve d'une intelligence fulgurante. [@hayes_gausss_2006]
 
-![Dans un entretien accordé au [Clay Mathematics Institute](https://www.claymath.org/library/annual_report/ar2008/08Interview.pdf) en 2008, [Maryam Mirzakhani](https://fr.wikipedia.org/wiki/Maryam_Mirzakhani) interrogée sur ses premiers souvenirs liés aux mathématiques, explique que son grand frère lui a parlé au collège du problème consistant à additionner les nombres de 1 à 100. Elle qui rêvait d'être écrivaine, tomba sous le charme des mathématiques : *"Je pense qu'il avait lu dans une revue de vulgarisation scientifique comment Gauss avait résolu ce problème. La solution était tout à fait fascinante pour moi. C'était la première fois que j'appréciais une belle solution, même si je n'aurais pas pu la trouver moi-même."* Ce qui ne l'a pas empêché, en 2014, d'être la première femme à obtenir la [médaille Fields](https://fr.wikipedia.org/wiki/M%C3%A9daille_Fields), la plus haute distinction en mathématiques.](images/maryam-mirzakhani.png)
+![Dans un entretien accordé au [Clay Mathematics Institute](https://www.claymath.org/library/annual_report/ar2008/08Interview.pdf) en 2008, [Maryam Mirzakhani](https://fr.wikipedia.org/wiki/Maryam_Mirzakhani) interrogée sur ses premiers souvenirs liés aux mathématiques, explique que son grand frère lui a parlé au collège du problème consistant à additionner les nombres de 1 à 100. Elle qui rêvait d'être écrivaine, tomba sous le charme des mathématiques : *"Je pense qu'il avait lu dans une revue de vulgarisation scientifique comment Gauss avait résolu ce problème. La solution était tout à fait fascinante pour moi. C'était la première fois que j'appréciais une belle solution, même si je n'aurais pas pu la trouver moi-même."* Ce qui ne l'a pas empêché, en 2014, d'être la première femme à obtenir la [médaille Fields](https://fr.wikipedia.org/wiki/M%C3%A9daille_Fields), la plus haute distinction en mathématiques.](images/maryam-mirzakhani.png){width=70% fig-align="center"}
 
 Et pourtant nous allons voir que l'inspiration du petit Gauss n'est peut-être en réalité pas moins accessible que ne l'était celle qui découpait mentalement par une ligne le rectangle en deux parties dans l'exemple précédent. L'anecdote est au contraire racontée de manière à nous impressionner. Cette histoire trouve sa source dans un essai commémoratif publié en 1856 par [@sartotrius_von_waltershausen_gauss_1856], collègue et ami de Gauss, un an après sa mort :
 
@@ -1021,7 +1021,7 @@ Gauss besuchte zuerst 1784, nachdem er sein siebentes Lebensjahr zurückgelegt, 
 
 </details>
 
-On remarque que plusieurs éléments du récit usuel sont absents de cette source d'origine. En effet il n'est fait mention ni des nombres de 1 à 100, ni d'aucune autre suite arithmétique particulière. De même, il ne donne aucune indication sur l'astuce ou la technique inventée par Gauss pour résoudre le problème, ainsi l'idée de combiner les nombres deux à deux n'est pas abordée, pas plus que la formule permettant de calculer la somme d'une série. Ces détails (et bien d’autres) ont été complétés par des auteurs ultérieurs. Pour paraphraser Luc Ferry, on peut affirmer que 99% des versions de cette anecdote qu'on trouve sur internet ne sont pas conformes à la version originale. Pour une analyse historique des différentes versions de cette histoire voir [@hayes_mathematical_2007].
+On remarque que plusieurs éléments du récit usuel sont absents de cette source d'origine. En effet il n'est fait mention ni des nombres de 1 à 100, ni d'aucune autre suite arithmétique particulière. De même, il ne donne aucune indication sur l'astuce ou la technique inventée par Gauss pour résoudre le problème, ainsi l'idée de combiner les nombres deux à deux n'est pas abordée, pas plus que la formule permettant de calculer la somme d'une série. Ces détails (et bien d’autres) ont été complétés par des auteurs ultérieurs. Pour paraphraser de nouveau Luc Ferry, on peut affirmer que 99% des versions de cette anecdote qu'on trouve sur internet ne sont pas conformes à la version originale. Pour une analyse historique des différentes versions de cette histoire voir [@hayes_mathematical_2007].
 
 Est-ce que Gauss s'y est réellement pris comme cela pour calculer cette somme ? On est maintenant en droit d'en douter. N'y a-t-il pas une manière plus naturelle d'aborder le problème et de mieux comprendre par quel bout l'esprit du petit Gauss aurait attrapé le problème ?
 
@@ -1318,7 +1318,7 @@ Comment étaient-ils capables d'une telle prouesse ? Il pourrait être tentant d
 > 3. Un quart à trois quart tu ajoutes: auprès de 1, 1 est égal.  
 > 4. Un demi que tu as fait tenir de l'intérieur de 1 tu arraches: un demi est la confrontation. 
 
-Décorticons ces 4 étapes : 
+Décortiquons ces 4 étapes : 
 
 1. L'analyse lexicale plus finement menée de Høyrup troque le mot initial d'addition par celui "d'empilement". En effet une [surface carrée]{style="color: red;"} (deux dimensions, d'aire $x^2$) et un côté (d'une dimension, de longueur $x$ qui se "confronte" au carré) ne peuvent pas être à strictement parler "additionnés" puisqu'ils sont de natures hétérogènes (de dimensions différentes). En revanche on peut voir le nombre $x$ comme l'aire d'un [rectangle]{style="color: green;"} de longueur 1 et de largeur $x$ (lequel "saillit" du carré comme le [forjet](https://fr.wiktionary.org/wiki/forjet) d'un bâtiment), et ainsi empiler ces deux surfaces juxtaposées (comme on le ferait de deux parcelles de terrain) pour obtenir une [surface totale]{style="color: blue;"} de trois quarts. La question étant alors de calculer quelle valeur de $x$ (côté du carré) réalise cette surface.
 
@@ -1352,9 +1352,9 @@ Il me semble que cette [algèbre géométrique](https://fr.wikipedia.org/wiki/Al
 
 - *al-muqabala* (**confrontation**) : qui regroupe les termes d'une même puissance afin que des quantités de même type ne se retrouvent pas à la fois dans les deux "membres de l'équation". 
 
-Déplacer, compléter, retrancher, réparer... Appliquer *al-jabr* et *al-muqabala* demande d'imaginer le déplacement d'une quantité d'un membre à l'autre de l'égalité, ou le rabattement d'un rectangle sur un carré pour compléter une figure. Ce sont des opérations mentales visuelles qui couplent des gestes de déplacement géométrique de figures (dits *cut-and-paste*) à des gestes d'écriture répétés et codifiés par le discours, qui ont fini par se sédimenter des siècles plus tard en simples règles syntaxiques et symboliques (comme "passer un terme de l'autre côté en changeant son signe"). Je trouve qu'il serait intéressant de mettre en oeuvre des séquences didactiques qui *ré-invente les formules* en revisitant les séquences historiques [@radford_quadratic_1996;@radford_second_2000], quitte comme on l'a fait par les hybrider à une terminologie moderne (l'inconnue $x$ introduite plus tard).
+Déplacer, compléter, retrancher, réparer... Appliquer *al-jabr* et *al-muqabala* demande d'imaginer le déplacement d'une quantité d'un membre à l'autre de l'égalité, ou le rabattement d'un rectangle sur un carré pour compléter une figure. Ce sont des opérations mentales visuelles qui couplent des gestes de déplacement géométrique de figures (dits *cut-and-paste*) à des gestes d'écriture répétés et codifiés par le discours, qui ont fini par se sédimenter des siècles plus tard en simples règles syntaxiques et symboliques (comme "passer un terme de l'autre côté en changeant son signe"). Je trouve qu'il serait intéressant de mettre en oeuvre des séquences didactiques qui *ré-inventent les formules* en revisitant les séquences historiques [@radford_quadratic_1996;@radford_second_2000], quitte comme on l'a fait par les hybrider à une terminologie moderne (l'inconnue $x$ introduite plus tard), pour ne pas parasiter le discours par un vocabulaire et des notations datés.
 
-L'organisation du traité de Al-Khwârizmî était déjà malgré tout relativement proche de la manière dont nous élaborons nos mathématiques aujourd'hui : il présente tout d'abord la théorie avec ses objets (nombre, racine ou carré), un vocabulaire spécifique (*al-jabr/al-muqabala*) introduisant une forme particulière de calcul comme extension des opérations arithmétiques aux objets de la théorie, puis des méthodes de résolution sur un mode procédural reflétant l'influence babylonienne, lesquelles sont démontrées *en annexes* par des arguments géométriques reflétant l'influence grecque. Enfin des exemples d'applications de ces méthodes pour des problèmes du quotidien sont fournis dans une seconde partie.
+L'organisation du traité de Al-Khwârizmî était déjà malgré tout relativement proche de la manière dont nous élaborons nos mathématiques aujourd'hui : il présente tout d'abord la théorie avec ses objets (nombre, inconnue ou son carré), un vocabulaire spécifique (*al-jabr/al-muqabala*) introduisant une forme particulière de calcul comme extension des opérations arithmétiques aux objets de la théorie, puis des méthodes de résolution sur un mode procédural reflétant l'influence babylonienne, lesquelles sont démontrées *en annexes* par des arguments géométriques reflétant l'influence grecque. Enfin des exemples d'applications de ces méthodes pour des problèmes du quotidien sont fournis dans une seconde partie.
 
 > J’ai rédigé, dans le domaine du calcul par la restauration, un abrégé englobant
 les plus fines et les plus nobles opérations du calcul dont les hommes ont besoin
@@ -1374,13 +1374,54 @@ rivière, à l’architecture ainsi qu’à d’autres aspects.  [@alkhwarizmi_a
 [^63]: Les termes enlevés sont nommés *nâqis*,dont le même mot désigne le membre manquant d'une personne amputée.
 [^64]: Chez Euclide déjà on retrouve dans les propositions 5 et 6 des Éléments cette approche géométrique pour résoudre des équations du second degré.
 
-La seule différence avec nos équations actuelles est que Al-Khwârizmî n'utilise aucun symbolisme, les nombres ne sont pas écrits en chiffres ~~arabes~~ indiens, les inconnues sont elles aussi désignées en toutes lettres, et les symboles $+$, $-$ ou $=$ n'ont pas encore été inventés, il s'agit d'une [algèbre rhétorique](https://fr.wikipedia.org/wiki/Alg%C3%A8bre_rh%C3%A9torique).
+La seule différence avec nos équations actuelles est que Al-Khwârizmî n'utilise aucun symbolisme, les inconnues sont désignées en toutes lettres, même les nombres ne sont pas écrits en chiffres ~~arabes~~ [indiens](https://fr.wikipedia.org/wiki/Chiffres_arabes#Origines_indiennes_et_transmission_arabe) mais de toutes lettres, et les symboles $+$, $-$ ou $=$ n'ont pas encore été inventés, il s'agit d'une [algèbre rhétorique](https://fr.wikipedia.org/wiki/Alg%C3%A8bre_rh%C3%A9torique).
 
-<!-- poème d'Ibn Al-Yāsamīn en 1190 [@abdeljaouad_ibn_2015] comme aujourd'hui elles sont rappées [@rapemathematiques_rieka_nodate] -->
+Pour faciliter l'apprentissage de ces méthodes algébriques, Ibn Al-Yāsamīn en fit en 1190 un poème didactique [@abdeljaouad_ibn_2015] comme aujourd'hui elles peuvent être rappées [@rapemathematiques_rieka_nodate].
+
+> Chargé par celui qui a besoin d’être aidé, et pour qui je ne vois aucun moyen de le contrarier,  
+> De clarifier l’algèbre par une présentation sous forme de quelques phrases versifiées,  
+> Et aménagées en vers de type rajaz, aux significations riches et en termes concis.  
+> Bien que ne cessant de chercher à l’éviter,  je n’ai pu que me mettre à la tâche ;  
+> Je l’ai récité, tout en m’excusant, pour que le lecteur pardonne toute défaillance.  
+> L’algèbre repose sur trois espèces : les biens, les nombres, puis les racines.  
+> Le bien est tout nombre carré, et sa racine l’un de ses côtés.  
+> Le nombre absolu n’a aucun rapport avec le carré et la racine. Comprend cela et va au but.  
+> Chose et racine sont synonymes, tout comme les termes père et géniteur.  
+> Certaines espèces égalent un nombre, composé à d’autres, ou simplement isolé.
 
 <div style="display: flex; justify-content: center;">
 <iframe width="560" height="315" src="https://www.youtube.com/embed/vBwaWRZyIBM?si=NMqtGQeHiRtEuKpX" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 </div>
+
+Tentons d'éclaircir ce poème, qui ne nous semble pas faciliter l'apprentissage mais au contraire l'obscurcir, et pour cause ! La manière dont nous concevons les nombres et les inconnues est très différente de celle qui prévalait au temps d'Al-Khwârizmî. Pour nous le nombre **trois** en soi fait sens, et peut-être même que vous en avez une image mentale sur la [droite numérique](https://fr.wiktionary.org/wiki/droite_num%C3%A9rique)[^66]. Pour Al-Khwârizmî, le terme *trois* joue le rôle d'un *adjectif* modifiant un *nom*, comme *trois pommes* ou *trois bananes*, mais pas **trois** considéré comme tel isolément[^65]. Un peu comme on pourrait parler d'une *[douzaine](https://en.wikipedia.org/wiki/Dozen) d'oeufs*, ou une *douzaine de donuts*, mais vous ne direz jamais "pense au nombre **douzaine**"[^67]. Comme le soutenait Alexandre [@daphrodise_commentaires_2025, A, 9, 990b 17-19] dans une vision aristotélicienne : *"tout nombre est le nombre de quelque chose"*. Cette structure grammaticale est conservée chez Al-Khwârizmî. Il y avait donc un lien inextricable entre une *quantité* (trois) et une *espèce* (pomme) pour que la formulation fasse sens à cette époque. Autrement dit *trois* joue le rôle de dénombrant et *pomme* est l'espèce dénombrée.  Il en allait de même pour les variables. En effet, pour nous $3x$ réfère au nombre **trois** multiplié par un autre nombre (inconnu) $x$, tandis que à l'époque médiévale arabe, quand ils parlent de *trois choses inconnues*, la *chose inconnue* n'est pas un nombre mais une *espèce*, comme lorsque l'on parle de *trois euros*, il ne s'agit pas de *trois multiplié par euros* où *euros* serait une quantité (un nombre), il s'agit d'une espèce[^68]. Un nombre n'existe pas seul dans l'énoncé, il comptabilise une collection d'unités d'une certaine espèce. D'ailleurs, même lorsqu'Al-Khwârizmî veut désigner une constante qu'il l'appelle "nombre simple" (ʿadad mufrad) dans la théorie, en pratique il lui attribue presque systématiquement une espèce monétaire : "trente-neuf *dirhams*". Le nombre a encore besoin d'un support (*dirham*) pour être manipulé dans la phrase. Le système d'Al-Khwârizmî est ainsi composé de trois espèces :
+
+- *dirham* (درهم) l'unité monétaire pour désigner une constante $c$.
+- *shay'* (شيء) signifiant "la chose" (ou *jidhr*, la racine[^71]) pour désigner inconnue recherchée ($x$ pour nous)
+- *mâl* (مال)	signfiant "le bien" ou "la fortune", pour désigner le carré de l'inconnue (soit $x^2$, la chose multipliée par elle-même[^69])
+
+Une équation telle que $x^2+10x=39$ s'énonçait littéralement :
+
+> Un bien (mâl) et dix choses (shay) égalent trente-neuf dirhams.
+
+Pour résoudre ce problème, il ne cherchait pas un nombre abstrait, mais la valeur de "la chose" (la racine du bien[^70]), qui est ici égale à 3.
+
+[^66]: [@dehaene1993mental] ont demandé à des participants de juger si un chiffre affiché à l'écran était pair ou impair en appuyant sur un bouton à gauche ou à droite. Bien que la taille du nombre n'avait aucun rapport avec la tâche assignée (la parité), les participants répondaient plus vite aux petits nombres avec la main gauche et aux grands nombres avec la main droite. Cela prouve l'activation automatique d'une représentation spatiale interne où les quantités sont ordonnées de gauche à droite sur ligne numérique mentale, un peu comme sur une règle graduée. L'étude a montré que cette orientation n'est pas uniquement biologique, mais aussi soumise à l'influence culturelle puisque chez des participants iraniens habitués à lire et écrire de droite à gauche, cet effet était inversé ou fortement atténué, confirmant l'impact du sens de lecture sur notre espace mental.
+
+[^65]: Dans leur conception un nombre n’est pas une entité séparée qui flotterait dans un monde [intelligible](https://fr.wikipedia.org/wiki/Sur_les_nombres). Preuve s'il en est que nos contemporains manipulent des abstractions moins évidentes qu'ils ne l'imaginent, et qui pourtant leur paraissent tout à fait familières et naturelles, j'y reviendrai dans la section dédiée à l'abstraction.
+
+[^67]: Exemple tiré de la vidéo ci-dessus.
+
+[^68]:  Ne dit-on pas d'ailleurs payer en espèces ? Cela provient étymologiquement du mot latin *speciēs*, qui signifiait initialement "apparence, aspect, type, catégorie", lequel a été dérivé en [bas latin](https://fr.wikipedia.org/wiki/Bas_latin) pour désigner dans le langage commercial une "marchandise", notamment des denrées rares et précieuses venues d'Orient (poivre, cannelle, gingembre, safran, etc.) dont la valeur était telle qu'elles étaient couramment employées comme moyen de paiement. En évoluant naturellement à l'oral dans la langue française, le mot *speciēs* s'est déformé phonétiquement pour devenir [épices](https://www.academie-francaise.fr/epices-especes-et-epiciers). Par ailleurs les savants et juristes ont dérivé du latin *speciēs* le mot *espèce* pour désigner le type, la sorte de quelque chose (ex: espèce animale). Nous verrons ensuite que Viète appellera son algèbre symbolique la *logistica speciosa* pour désigner le calcul sur les espèces.
+
+[^69]: Un *mâl* représente un capital ou une somme d'argent investie qui génère un produit. Ainsi la "fortune" est vue comme l'aboutissement, la quantité complète qui a "poussé/fructifié" à partir de sa racine lorsque celle-ci se multiplie par elle-même. L'élévation au carré avait déjà un nom imagé chez Diophante : le carré d'une inconnue s'appelait *dynamis* (δύναμις), ce qui signifie "puissance" ou "capacité". Le mot *mâl* portait cette même idée de puissance financière et matérielle. Un *mâl* pour un *bien* j'ai envie de dire (haha) !
+
+
+[^70]: Ou la racine du mal 😈 c'est selon (bon OK j'arrête les jeux de mots !). 
+
+[^71]: Racine qui désigne la base d'une plante, le socle sur lequel tout repose, qui est enfouie donc cachée comme l'inconnue.
+
+<!-- Dans l'algère pré-moderne, ils concevaient les monômes, les polynômes et les équations de manière très différente. -->
+
 
 <!-- #### Le rôle des symboles mathématiques -->
 
