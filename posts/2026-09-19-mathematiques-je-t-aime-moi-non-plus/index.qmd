@@ -276,6 +276,8 @@ Dans cette section je passe en revue une liste d'explications non exhaustive du 
 
 <!-- Zelda -->
 
+<!-- Beaucoup de gens disent que les mathématiques sont une discipline progressive, et que si on rate un échelon, l’année d’après, c’est fichu. A mon avis, ça n’est pas tout à fait vrai, c’est pourquoi, dans mon livre, j’ai voulu éviter de suivre un ordre chronologique de progression dans les notions. En revanche, c’est vrai que si on a raté les équations du premier degré, on est foutu pour celles du second degré ! Les enseignants en ont conscience, on parle d’ailleurs de « pédagogie spiralaire » pour évoquer cette progression. -->
+
 ### Les mathématiques modernes
 
 ### Le rapport à l'erreur
@@ -497,9 +499,13 @@ Trêve de plaisanterie, faisons preuve de charité intellectuelle à l'égard de
 
 ### Le règne de l'utile
 
-Cependant Luc Ferry ne contente pas de faire ce constat, non, en creux il envoie un signal où il signifie que tout le contenu mathématiques du secondaire qui est rarement appliqué ne sert donc à rien si ce n'est aux "matheux", contrairement aux autres que cela ennuie [@le_huffpost_epingle_2018]. Ce qui sert *in fine* la soupe à ceux qui clâment haut et fort que *"les maths ça ne sert à rien"*[^26], pour eux, puisqu'il conclut en fin d'interview (au sujet du rapport Villani) par :
+Cependant Luc Ferry ne contente pas de faire ce constat, non, en creux il envoie un signal où il signifie que tout le contenu mathématiques du secondaire qui est rarement appliqué ne sert donc à rien[^73] si ce n'est aux "matheux", contrairement aux autres que cela ennuie [@le_huffpost_epingle_2018]. Ce qui sert *in fine* la soupe à ceux qui clâment haut et fort que *"les maths ça ne sert à rien"*[^26], pour eux, puisqu'il conclut en fin d'interview (au sujet du rapport Villani) par :
 
 > À mon avis ça ne va pas rendre la bosse des maths à ceux qui ne l'ont pas (*rire*).
+
+[^73]: xkcd 1050 : [Forgot Algebra](https://www.explainxkcd.com/wiki/index.php/1050:_Forgot_Algebra)
+
+    ![](images/forgot-algebra.png){width=200px}
 
 [^26]: Il faut aussi savoir lire entre les lignes, ceux qui affirment que *"les maths ça ne sert à rien"* sont bien souvent ceux qui éprouvent des difficultés avec la matière, donc qui sont dans une situation d'incompréhension désagréable. Le rejet d'une matière est dans ce cas de figure un mécanisme de défense émotionnel. Face à la frustration de l'incompréhension et au sentiment d'échec, il est plus facile et moins douloureux pour l'ego de dévaloriser l'utilité des mathématiques plutôt que d'admettre ses propres difficultés. Comme le disait déjà [@fontenelle_utilite_1699] en son temps : "On traite volontiers d'inutile ce qu'on ne sait point, c'est une espèce de vengeance, et comme les mathématiques et la physique sont assez généralement inconnnues, elles passent assez généralement pour inutiles. La source de leur malheur est manisfeste, elles sont épineuses, sauvages et d'un accès difficile."
 
@@ -660,8 +666,10 @@ Au delà du comique de la circularité[^17], sa réponse concilie à la fois le 
 
 [^20]: Doctrine philosophique de l'utilitarisme de John Stuart Mill.
 
-> Les points de suspension et le nombre croissant de mathématiciens à travers le monde pourraient faire craindre l’extinction du délicieux crustacé. Ces points miment en réalité le cercle herméneutique que la réponse esquisse malicieusement. Les sciences mathématiques n’ont pour objet et seule justification qu’elles-mêmes. La fin ultime de la science est la science, aussi gratuite et non profitable puisse-t-elle paraître aux non-savants dans l’immédiat ou même dans l’absolu. **L’intérêt collectif de la recherche semble ici réduit au bon plaisir d’une catégorie de chercheurs qui trouvent dans les retombées de leurs recherches leur bonheur gastronomique et leur alibi (dé)ontologique**. Mais la revendication de l’absolu de la recherche scientifique et le rejet ironique de toute forme d’application utilitaire s’appuient en réalité dans l’exemple cité sur une invention, le frigidaire, dont chacun peut comprendre qu’il ne sert pas seulement à garder au frais les décapodes que les sectateurs d’Uranie, nos collègues mathématiciens, aiment tant. **Le non-chercheur, exclu ostensiblement du cercle herméneutique, y est en réalité réadmis par le biais d’une application scientifique, d’un produit technologique qui fait aussi son confort depuis un siècle**. Le non-spécialiste est ainsi incité à comprendre les exigences de ces mathématiciens qui en cherchant à satisfaire leur plaisir font en réalité l’intérêt de tout le monde.
+> Les points de suspension et le nombre croissant de mathématiciens à travers le monde pourraient faire craindre l’extinction du délicieux crustacé. Ces points miment en réalité le cercle herméneutique que la réponse esquisse malicieusement. Les sciences mathématiques n’ont pour objet et seule justification qu’elles-mêmes. La fin ultime de la science est la science, aussi gratuite et non profitable puisse-t-elle paraître aux non-savants dans l’immédiat ou même dans l’absolu. **L’intérêt collectif de la recherche semble ici réduit au bon plaisir d’une catégorie de chercheurs qui trouvent dans les retombées de leurs recherches[^74] leur bonheur gastronomique et leur alibi (dé)ontologique**. Mais la revendication de l’absolu de la recherche scientifique et le rejet ironique de toute forme d’application utilitaire s’appuient en réalité dans l’exemple cité sur une invention, le frigidaire, dont chacun peut comprendre qu’il ne sert pas seulement à garder au frais les décapodes que les sectateurs d’Uranie, nos collègues mathématiciens, aiment tant. **Le non-chercheur, exclu ostensiblement du cercle herméneutique, y est en réalité réadmis par le biais d’une application scientifique, d’un produit technologique qui fait aussi son confort depuis un siècle**. Le non-spécialiste est ainsi incité à comprendre les exigences de ces mathématiciens qui en cherchant à satisfaire leur plaisir font en réalité l’intérêt de tout le monde.
 Mais, dira-t-on, celui de Laurent Schwartz est moins une pratique mathématique qu’un discours second sur sa science, un aphorisme qui ne remet pas en cause les présupposés téléologiques et les exigences de la recherche, la nécessité d’une gratuité absolue. C’est une évidence. Et cependant, comment ne pas remarquer que le mathématicien reconnaît la légitimité de la question, qu’il se sent contraint de donner une réponse qui n’a d’humoristique que le ton, et qu’il concède que le trait d’union avec le monde, qu’opèrent ici les physiciens (c’est-à-dire d’autres chercheurs) à travers la création du réfrigérateur, est une condition et une conséquence des mathématiques. En somme, que les mathématiciens ont aussi besoin de pouvoir profiter de leurs recherches, que la gratuité épistémique n’est pas nécessairement improductive.
+
+[^74]: "A large part of mathematics which becomes useful developed with absolutely no desire to be useful, and in a situation where nobody could possibly know in what area it would become useful; and there were no general indications that it ever would be so. By and large it is uniformly true in mathematics that there is a time lapse between a mathematical discovery and the moment when it is useful; and that this lapse of time can be anything from 30 to 100 years, in some cases even more; and that the whole system seems to function without any direction, without any reference to usefulness, and without any desire to do things which are useful." [John von Neumann](https://fr.wikipedia.org/wiki/John_von_Neumann) (The Role of Mathematics in the Sciences and in Society, 1954), discours publié dans [@taub1963john].
 
 Ce qui anime le scientifique, nous dit [@poincare_valeur_2005]  :
 
@@ -1382,9 +1390,49 @@ $$ {\color{red}ax^2}+{\color{green}bx}+{\color{blue}c}={\color{red}a}\biggl((x+ 
 
 ![[Wikipédia - Complétion du carré](https://fr.wikipedia.org/wiki/Compl%C3%A9tion_du_carr%C3%A9)](images/Completing_the_square.gif){fig-align="center"}
 
-À partir de l'identité remarquable ci-dessus, on peut même apporter une preuve visuelle, sans mots [@nelsen1993proofs], du [théorème de Pythagore](https://fr.wikipedia.org/wiki/Th%C3%A9or%C3%A8me_de_Pythagore):
+À partir de l'identité remarquable ci-dessus, on peut même apporter une preuve visuelle, sans mots[^72] [@nelsen1993proofs], du [théorème de Pythagore](https://fr.wikipedia.org/wiki/Th%C3%A9or%C3%A8me_de_Pythagore):
 
-![](images/pythagore-preuve-visuelle.png){fig-align="center"}
+![Une version animée est disponible sur [Mathematical Visual Proofs](https://www.youtube.com/watch?v=yfGtbNgcrQ8)](images/pythagore-preuve-visuelle.png){fig-align="center"}
+
+<div style="display: flex; justify-content: center;">
+<iframe width="560" height="315" src="https://www.youtube.com/embed/CAkMUdeB06o?si=kaJYW_SST2QD6cXk" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+</div>
+
+
+<p style="text-align:center; font-style:italic; margin-top:8px; font-size:14px; color:#555;">
+    Une version "waterproof".
+  </p>
+  
+[^72]: xkcd 3201 : [Proof Without Content](https://www.explainxkcd.com/wiki/index.php/3201:_Proof_Without_Content)
+
+    ![](images/proof-without-content.png){width=200px}
+
+> Je pense qu’il est important d’expliquer aux enfants pourquoi les choses sont vraies. Un bon exemple, c’est le théorème de Pythagore. On l’apprend au collège, mais on n’apprend pas pourquoi il est vrai. Donc les élèves connaissent les propriétés du triangle rectangle, ce qui ne leur servira jamais, alors que si on avait essayé de leur faire comprendre pourquoi le théorème est vrai… Le jour où je l’ai compris, moi, j’étais ébloui !  
+> Les professeurs d’autres disciplines, en histoire par exemple, peuvent être confrontés à des élèves qui mettent en doute ce qu’ils disent. L’enseignant de mathématiques, lui, a une particularité : il énonce des vérités dont l’élève peut s’assurer par lui-même qu’elles sont vraies. Ainsi, le théorème de Pythagore n’est vrai pas parce que l’enseignant l’a dit, mais parce que je peux le démontrer. On ne peut pas nous rouler. Il y a peu de disciplines qui permettent de lutter aussi efficacement contre les fake news ! [@ghys_enfants_2025]
+
+En effet dans les autres matières, comme en histoire ou en géographie, l'élève n'a d'autre choix que de croire son maître sur parole (il ne peut pas aller immédiatement vérifier lui-même la date d'une bataille ou l'existence d'un fleuve lointain). En revanche, en mathématiques, l'enfant n'a pas besoin de faire confiance à l'adulte. Grâce à la force du raisonnement logique, il possède en lui-même les ressources pour vérifier la vérité d'un résultat et peut même, s'il a raison, tenir tête à son professeur.
+
+[@ghys_lirrationnel_2017] revient sur ses souvenirs d'école primaire : 
+
+> Un jour, alors que j’étais en CM2, mon maître d’école demanda à ses élèves [...] :    
+> — **Pouvez-vous dessiner un carré dont la surface est le double de celle du
+carré initial** ?  
+> Nous nous mîmes alors à griffonner fébrilement sur notre cahier de brouillon
+jusqu’à ce que l’un d’entre nous ait l’idée de décomposer chacun des quatre
+carrés en deux triangles, comme ceci :
+
+![© Etienne Ghys](images/menon-platon.png)
+
+> **Alors, cela saute aux yeux**. Le petit carré initial contient deux triangles, et le carré du milieu, formé par les
+diagonales, en contient quatre : deux fois plus. Nous venions de démontrer notre
+premier théorème : le carré dont le côté est la diagonale a une surface double. C’était lumineux. Je savais que c’était vrai, non pas parce que mon instituteur me l’avait dit, mais parce que **je** l’avais démontré. C’était **rationnel**[^75], au sens du dictionnaire de l’Académie : «ce qui se conçoit par l’entendement». Bien plus tard, j’ai compris que mon instituteur avait probablement lu Platon. Dans
+le célèbre dialogue du [Ménon](https://fr.wikipedia.org/wiki/M%C3%A9non), Socrate appelle un jeune esclave et lui fait jouer
+exactement le même jeu du carré. À grand renfort de questions, il lui fait découvrir que le carré de la diagonale vaut deux fois le carré du côté. La fameuse
+[maïeutique socratique](https://fr.wikipedia.org/wiki/Ma%C3%AFeutique_(philosophie)) : **le pédagogue fait naître des idées qui étaient déjà présentes chez l’élève**. C’est l’occasion de rendre hommage à mon instituteur, à nos
+instituteurs et institutrices : nous leur devons tant.
+
+[^75]: Dans ce texte, Étienne Ghys montre aussi comment l’irrationnel en mathématiques naît paradoxalement d’une démarche rationnelle et démonstrative qui bouscule l’intuition première. Selon la légende [Hippase de Métaponte
+](https://fr.wikipedia.org/wiki/Hippase_de_M%C3%A9taponte), en découvrant l'existence de grandeurs incommensurables, se serait potentiellement fait jeté à la mer par ses condisciples. 
 
 Il me semble que cette [algèbre géométrique](https://fr.wikipedia.org/wiki/Alg%C3%A8bre_g%C3%A9om%C3%A9trique) est particulièrement propice à cette *domestication des yeux» qui s’accompagne d’une «domestication des gestes» et du «discours»* permettant d'appréhender **avec sens** les relations algébriques que les élèves doivent utiliser. 
 
@@ -1476,7 +1524,9 @@ Dans l'algère pré-moderne, ils concevaient par conséquent les monômes, les p
 
 <!-- #### Le rôle des symboles mathématiques -->
 
+<!-- L'ancêtre de notre $x$  -->
 
+<!-- xray, preuve que l'histoire il y a une part de croyance -->
 
 <!-- > L'histoire de l'algèbre montre en effet que c'est un souci d'efficacité qui a amené les anciens mathématiciens à développer le langage algébrique: il émerge -->
 <!-- comme une abréviation du langage parlé. Par exemple, Diophante a utilisé le -->
