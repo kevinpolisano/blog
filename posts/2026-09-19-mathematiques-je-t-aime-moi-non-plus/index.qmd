@@ -1382,7 +1382,7 @@ $$ {\color{red}ax^2}+{\color{green}bx}+{\color{blue}c}={\color{red}a}\biggl((x+ 
 
 ![[Wikipédia - Complétion du carré](https://fr.wikipedia.org/wiki/Compl%C3%A9tion_du_carr%C3%A9)](images/Completing_the_square.gif){fig-align="center"}
 
-À partir de l'identité remarque ci-dessus, on peut même apporter une preuve visuelle, sans mots [@nelsen1993proofs], du [théorème de Pythagore](https://fr.wikipedia.org/wiki/Th%C3%A9or%C3%A8me_de_Pythagore):
+À partir de l'identité remarquable ci-dessus, on peut même apporter une preuve visuelle, sans mots [@nelsen1993proofs], du [théorème de Pythagore](https://fr.wikipedia.org/wiki/Th%C3%A9or%C3%A8me_de_Pythagore):
 
 ![](images/pythagore-preuve-visuelle.png){fig-align="center"}
 
