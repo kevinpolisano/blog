@@ -1435,7 +1435,7 @@ Tentons d'éclaircir ce poème, qui ne nous semble pas faciliter l'apprentissage
 Cette structure grammaticale est conservée chez Al-Khwârizmî, il y avait un lien inextricable entre une *quantité* (trois) et une *espèce* (pomme) pour que la formulation fasse sens à cette époque. Autrement dit *trois* joue le rôle de dénombrant et *pomme* est l'espèce dénombrée.  Il en allait de même pour les variables. En effet, pour nous $3x$ réfère au nombre **trois** multiplié par un autre nombre (inconnu) $x$, tandis que à l'époque médiévale arabe, quand ils parlent de *trois choses inconnues*, la *chose inconnue* n'est pas un nombre mais une *espèce*, comme lorsque l'on parle de *trois euros*, il ne s'agit pas de *trois multiplié par euros* où *euros* serait une quantité (un nombre), il s'agit d'une espèce[^68]. Un nombre n'existe pas seul dans l'énoncé, il comptabilise une collection d'unités d'une certaine espèce. D'ailleurs, même lorsqu'Al-Khwârizmî veut désigner une constante qu'il l'appelle "nombre simple" (*ʿadad mufrad*) dans la théorie, en pratique il lui attribue presque systématiquement une espèce monétaire : "trente-neuf *dirhams*". Le nombre a encore besoin d'un support (*dirham*) pour être manipulé dans la phrase. Le système d'Al-Khwârizmî est ainsi composé de trois espèces :
 
 - *dirham* (درهم) l'unité monétaire pour désigner une constante $c$.
-- *shay'* (شيء) signifiant "la chose"[^71b] (ou *jidhr*, la racine[^71]) pour désigner l'inconnue recherchée ($x$ pour nous)
+- *shay'* (شيء) signifiant "la chose"[^71b] (ou *jidhr* (جذر), la racine[^71]) pour désigner l'inconnue recherchée ($x$ pour nous)
 - *mâl* (مال)	signifiant "le bien" ou "la fortune", pour désigner le carré de l'inconnue (soit $x^2$, la chose multipliée par elle-même[^69])
 
 Une équation telle que $x^2+10x=39$ s'énonçait littéralement :
@@ -1461,22 +1461,18 @@ Pour résoudre ce problème, il ne cherchait pas un nombre abstrait, mais la val
 
 [^71b]: Selon le mathématicien du 14ème siècle Antonio de Mazzinghi : "une chose est une quantité occulte" [@franci_antonio_1988], dont l'identité sera dévoilée une fois le problème résolu.
 
-<!-- Dans l'algère pré-moderne, ils concevaient les monômes, les polynômes et les équations de manière très différente. -->
+La relation entre ces trois espèces (*dirham*, *shay*, *mâl*) s'apparente en quelque sorte à celle qui existe entre différentes unités monétaires, par exemple dans le [système monétaire de l'Ancien régime](https://fr.wikipedia.org/wiki/Syst%C3%A8me_mon%C3%A9taire_du_royaume_de_France#Les_unit%C3%A9s_de_compte) hérité de Charlemagne, les unités de compte étaient la *livre*, le *sou* et le *denier* (1 livre = 20 sous = 240 deniers, sur une base duodécimale et vigésimale); tandis que le système américain (*dollar*, *quarter*, *nickel*, *penny*) est un système décimal moderne basé sur le centième (1 dollar = 4 quarters = 20 nickels = 100 pennies). 
+
+Quand on écrit en notation moderne $2x^2+3x+8$, cela revient pour eux à faire l'inventaire d'un porte-monnaie : *J'ai 2 jetons mal, 3 jetons shay, 8 dirhams*. Il s'agit d'une collection, une aggrégation, comme dans *2 heures, 3 minutes, 8 secondes (2h03m08s)*. Ici l'inconnue *shay* fonctionne un peu comme une unité monétaire mystérieuse dont on ignore la valeur (ex : un sac de bonbons opaque) ; quant au *mal*, il correspond à une autre unité dont la valeur équivaut à *shay* multiplié par lui-même. C'est pourquoi ils ne pouvaient pas conceptuellement envisager des coefficients indéterminés $a$, $b$ ou $c$ et des équations du type $ax^2+bx+c=0$, pour la simple et bonne raison que leur système de notation permet de décrire une "espèce" inconnue, mais pas une quantité inconnue de cette espèce. Donc Al-Khwârizmî ne pouvait pas, dans ce paradigme, donner une formule générale comme celle utilisant le discriminant (cf. plus haut) en fonction des paramètres $a,b,c$ dans la mesure où ces quantités ne sont pas séparables de leur espèce respective. Al-Khwârizmî procède donc par l'exemple, il propose des problèmes concrets que le lecteur peut ensuite extrapoler à d'autres situations, problèmes qui possèdent une règle générale qu'il explicite en s'appuyant sur ces cas particuliers.
+
+Dans l'algère pré-moderne, ils concevaient par conséquent les monômes, les polynômes et les équations de manière très différente de la nôtre. Al-Khwârizmî posa des jalons essentiels en formalisant ses règles, les preuves, et en étudiant systématiquement les équations du second degré ramenées à une forme canonique, sans recourir au symbolisme. Pour autant, il n'était pas le premier dans l'histoire à triturer des équations, puisque [Diophante d'Alexandrie](https://fr.wikipedia.org/wiki/Diophante_d%27Alexandrie) dans la Grèce antique du IIIè siècle résolvait déjà des équations (de plus haut degrés !), qui plus est en s'appuyant quant à lui sur un symbolisme élaboré.
 
 
 <!-- #### Le rôle des symboles mathématiques -->
 
 
 
-<!-- > Bien qu'il soit toujours possible, pour répondre à ces questions, de faire appel -->
-<!-- à une épistémologie non historique, il nous semble que le recours à l'histoire des -->
-<!-- idées algébriques peut apporter des renseignements importants. En effet, pendant -->
-<!-- très longtemps, l'algèbre a été dépourvue de symboles. On pourrait même dire -->
-<!-- que l'émergence du langage algébrique, qui trouve son origine au début du XVIe -->
-<!-- siècle ap. J.-C, est une affaire récente. Les premières idées algébriques, d'après les -->
-<!-- documents historiques, remontent au moins à la fin de la première dynastie babylonienne, c'est-à-dire à la fin du XVIIe siècle av. J.-C. Examiner en profondeur l'histoire -->
-<!-- de l'algèbre, surtout dans sa période présymbolique, peut nous permettre de voir -->
-<!-- les premiers pas des idées algébriques. [...] L'histoire de l'algèbre montre en effet que c'est un souci d'efficacité qui a amené les anciens mathématiciens à développer le langage algébrique: il émerge -->
+<!-- > L'histoire de l'algèbre montre en effet que c'est un souci d'efficacité qui a amené les anciens mathématiciens à développer le langage algébrique: il émerge -->
 <!-- comme une abréviation du langage parlé. Par exemple, Diophante a utilisé le -->
 <!-- symbole ς pour désigner l'inconnue car, d'après Heath (1910), c'est une déclinaison de la dernière lettre du mot grec arithmos (ἀριθμός). Les Maestri d'Abaco -->
 <!-- du Moyen Âge italien ont souvent utilisé «co.», à la place du mot cosa (chose), et -->
@@ -1970,7 +1966,11 @@ Les Éléments d'Euclide est le plus ancien ouvrage traitant la géométrie de m
 
 #### La ligne et le point
 
-Dans son livre, [@longo2023cauchemar] fait le récit de ce qui selon lui représente le véritable "Big Bang" des mathématiques occidentales, bien plus que la méthode axiomatique dont on a fait d'Euclide l'inventeur et un "précurseur d'Hilbert". Cette révolution conceptuelle, c'est l'invention de la ligne sans épaisseur. Quand on y réfléchit, cette conception a quelque chose de scandaleux ! Qui a déjà vu une ligne sans épaisseur ? Saint Augustin déjà remarquait que le plus fin des fils d'araignée possède une épaisseur. L'idée géniale d'Euclide ne provient donc pas de l'expérience sensible, mais de la pure imagination, comme l'image que l'on se figure d'un cercle parfait qui n'existe nul part dans la nature. Cette idéalité de la droite sans épaisseur devient malgré tout un *objet mathématique* que l'on va manipuler par la pensée, brique de base du système axiomatique d'Euclide à partir duquel on va pouvoir dériver d'innombrables théorèmes mathématiques. La fécondité de ces concepts abstraits et de leurs interactions m'a toujours fasciné, et le concept de *droite géométrique* en fait partie, peut-être sous l'influence du papier-peint de ma chambre quand j'étais jeune :-)
+Dans son livre, [@longo2023cauchemar] fait le récit de ce qui selon lui représente le véritable "Big Bang" des mathématiques occidentales, bien plus que la méthode axiomatique dont on a fait d'Euclide l'inventeur et un "précurseur d'Hilbert". Cette révolution conceptuelle, c'est l'invention de la ligne sans épaisseur. Quand on y réfléchit, cette conception a quelque chose de scandaleux ! Qui a déjà vu une ligne sans épaisseur ? Saint Augustin déjà remarquait que le plus fin des fils d'araignée possède une épaisseur. L'idée géniale d'Euclide ne provient donc pas de l'expérience sensible, mais de la pure imagination, comme l'image que l'on se figure d'un cercle parfait qui n'existe nul part dans la nature.
+
+![Ceci n'est pas un cercle (non d'une [pipe](https://fr.wikipedia.org/wiki/La_Trahison_des_images) !)](images/Circle.svg){width=50% fig-align="center"}
+
+Cette idéalité de la droite sans épaisseur devient malgré tout un *objet mathématique* que l'on va manipuler par la pensée, brique de base du système axiomatique d'Euclide à partir duquel on va pouvoir dériver d'innombrables théorèmes mathématiques. La fécondité de ces concepts abstraits et de leurs interactions m'a toujours fasciné, et le concept de *droite géométrique* en fait partie, peut-être sous l'influence du papier-peint de ma chambre quand j'étais jeune :-)
 
 ![Ma chambre euclidienne lorsque j'habitais chez mes parents](images/ma-chambre-euclidienne.jpg)
 
