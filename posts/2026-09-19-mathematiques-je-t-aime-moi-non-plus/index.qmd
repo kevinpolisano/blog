@@ -1374,15 +1374,21 @@ Autrement dit, comme Mr Jourdain, les babyloniens résolvaient sans le savoir un
 
 ![](images/identite-remarquable.png){fig-align="center"}
 
-Combien d'élèves de collège apprennent par coeur l'identité remarquable $(a+b)^2=a^2+2ab+b^2$ sans en percevoir le sens géométrique ? De même pour la distributivité du produit $(a+b)(c+d)=ac+ad+bc+bd$ en décomposant le rectangle de largeur $a+b$ et de hauteur $c+d$ en quatre sous-rectangles. Ou encore pour la formule du [discriminant](https://fr.wikipedia.org/wiki/Discriminant) $\Delta=b^2-4ac$ donnant lieu aux deux solutions : $$ x = - {\color{green}\frac{b}{2a}} \pm \sqrt{{\color{orange}\left(\frac{b}{2a}\right)^2} - {\color{blue}\frac ca}} $$ 
+Combien d'élèves de collège apprennent par coeur l'identité remarquable $(a+b)^2=a^2+2ab+b^2$ sans en percevoir le sens géométrique ? De même pour la règle de distributivité du produit $(a+b)(c+d)=ac+ad+bc+bd$ en décomposant le rectangle de largeur $a+b$ et de hauteur $c+d$ en quatre sous-rectangles. Ou encore pour la formule du [discriminant](https://fr.wikipedia.org/wiki/Discriminant) $\Delta=b^2-4ac$ donnant lieu aux deux solutions : $$ x = - {\color{green}\frac{b}{2a}} \pm \sqrt{{\color{orange}\left(\frac{b}{2a}\right)^2} - {\color{blue}\frac ca}} $$ 
 
-pour résoudre en toute généralité l'équation du second degré, via une complétion du carré déguisée : 
+résolvant en toute généralité l'équation du second degré, via une complétion du carré déguisée : 
 
 $$ {\color{red}ax^2}+{\color{green}bx}+{\color{blue}c}={\color{red}a}\biggl((x+ {\color{green}\frac b {2a}})^2-\frac{{\color{orange}b^2}-{\color{blue}4ac}}{{\color{red}4a^2}}\biggr)=0 $$
 
 ![[Wikipédia - Complétion du carré](https://fr.wikipedia.org/wiki/Compl%C3%A9tion_du_carr%C3%A9)](images/Completing_the_square.gif){fig-align="center"}
 
-Il me semble que cette [algèbre géométrique](https://fr.wikipedia.org/wiki/Alg%C3%A8bre_g%C3%A9om%C3%A9trique) est particulièrement propice à cette *domestication des yeux» qui s’accompagne d’une «domestication des gestes» et du «discours»* permettant d'appréhender **avec sens** les relations algébriques que les élèves doivent utiliser. Ce n'est peut-être pas un hasard si historiquement la géométrie a accompagné la pensée algébrique, jusqu'au IXe siècle avec [Al-Khwârizmî](https://fr.wikipedia.org/wiki/Al-Khw%C3%A2rizm%C3%AE)[^60] considéré comme le père de l'algèbre, qui établit les démonstrations[^61] de la résolution systématique des équations du second degré en s'appuyant sur le même type de raisonnement géométrique, avec la patte de la rigueur des mathématiques grecques[^64]. Grâce à quoi il pose les bases de l'algèbre en développant dans son ouvrage fondateur [@alkhwarizmi_abrege_calcul] une classification systématique des équations quadratiques ramenées à [six formes canoniques](https://fr.wikipedia.org/wiki/Abr%C3%A9g%C3%A9_du_calcul_par_la_restauration_et_la_comparaison#Premi%C3%A8re_partie) (chacune ayant sa propre démonstration géométrique); ainsi que des opérations formalisées pour se ramener à ces six cas qu'il nomme :
+À partir de l'identité remarque ci-dessus, on peut même apporter une preuve visuelle, sans mots [@nelsen1993proofs], du [théorème de Pythagore](https://fr.wikipedia.org/wiki/Th%C3%A9or%C3%A8me_de_Pythagore):
+
+![](images/pythagore-preuve-visuelle.png){fig-align="center"}
+
+Il me semble que cette [algèbre géométrique](https://fr.wikipedia.org/wiki/Alg%C3%A8bre_g%C3%A9om%C3%A9trique) est particulièrement propice à cette *domestication des yeux» qui s’accompagne d’une «domestication des gestes» et du «discours»* permettant d'appréhender **avec sens** les relations algébriques que les élèves doivent utiliser. 
+
+Ce n'est peut-être pas un hasard si historiquement la géométrie a accompagné la pensée algébrique, jusqu'au IXe siècle avec [Al-Khwârizmî](https://fr.wikipedia.org/wiki/Al-Khw%C3%A2rizm%C3%AE)[^60] considéré comme le père de l'algèbre, qui établit les démonstrations[^61] de la résolution systématique des équations du second degré en s'appuyant sur le même type de raisonnement géométrique, avec la patte de la rigueur des mathématiques grecques[^64]. Grâce à quoi il pose les bases de l'algèbre en développant dans son ouvrage fondateur [@alkhwarizmi_abrege_calcul] une classification systématique des équations quadratiques ramenées à [six formes canoniques](https://fr.wikipedia.org/wiki/Abr%C3%A9g%C3%A9_du_calcul_par_la_restauration_et_la_comparaison#Premi%C3%A8re_partie) (chacune ayant sa propre démonstration géométrique); ainsi que des opérations formalisées pour se ramener à ces six cas qu'il nomme :
 
 - *al-jabr*[^62] (**restauration**) : qui consiste à "réparer" une quantité diminuée en lui ajoutant ce qui lui manque, autrement dit à éliminer les termes négatifs[^63];
 
