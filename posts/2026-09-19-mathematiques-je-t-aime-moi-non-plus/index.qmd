@@ -1518,12 +1518,131 @@ Pour résoudre ce problème, il ne cherchait pas un nombre abstrait, mais la val
 
 La relation entre ces trois espèces (*dirham*, *shay*, *mâl*) s'apparente en quelque sorte à celle qui existe entre différentes unités monétaires, par exemple dans le [système monétaire de l'Ancien régime](https://fr.wikipedia.org/wiki/Syst%C3%A8me_mon%C3%A9taire_du_royaume_de_France#Les_unit%C3%A9s_de_compte) hérité de Charlemagne, les unités de compte étaient la *livre*, le *sou* et le *denier* (1 livre = 20 sous = 240 deniers, sur une base duodécimale et vigésimale); tandis que le système américain (*dollar*, *quarter*, *nickel*, *penny*) est un système décimal moderne basé sur le centième (1 dollar = 4 quarters = 20 nickels = 100 pennies). 
 
-Quand on écrit en notation moderne $2x^2+3x+8$, cela revient pour eux à faire l'inventaire d'un porte-monnaie : *J'ai 2 jetons mal, 3 jetons shay, 8 dirhams*. Il s'agit d'une collection, une aggrégation, comme dans *2 heures, 3 minutes, 8 secondes (2h03m08s)*. Ici l'inconnue *shay* fonctionne un peu comme une unité monétaire mystérieuse dont on ignore la valeur (ex : un sac de bonbons opaque) ; quant au *mal*, il correspond à une autre unité dont la valeur équivaut à *shay* multiplié par lui-même. C'est pourquoi ils ne pouvaient pas conceptuellement envisager des coefficients indéterminés $a$, $b$ ou $c$ et des équations du type $ax^2+bx+c=0$, pour la simple et bonne raison que leur système de notation permet de décrire une "espèce" inconnue, mais pas une quantité inconnue de cette espèce. Donc Al-Khwârizmî ne pouvait pas, dans ce paradigme, donner une formule générale comme celle utilisant le discriminant (cf. plus haut) en fonction des paramètres $a,b,c$ dans la mesure où ces quantités ne sont pas séparables de leur espèce respective. Al-Khwârizmî procède donc par l'exemple, il propose des problèmes concrets que le lecteur peut ensuite extrapoler à d'autres situations, problèmes qui possèdent une règle générale qu'il explicite en s'appuyant sur ces cas particuliers.
+Quand on écrit en notation moderne $${\color{red}2x^2}+{\color{green}3x}+{\color{blue}8}$$ cela revient pour eux à faire l'inventaire d'un porte-monnaie : 
 
-Dans l'algère pré-moderne, ils concevaient par conséquent les monômes, les polynômes et les équations de manière très différente de la nôtre. Al-Khwârizmî posa des jalons essentiels en formalisant ses règles, les preuves, et en étudiant systématiquement les équations du second degré ramenées à une forme canonique, sans recourir au symbolisme. Pour autant, il n'était pas le premier dans l'histoire à triturer des équations, puisque [Diophante d'Alexandrie](https://fr.wikipedia.org/wiki/Diophante_d%27Alexandrie) dans la Grèce antique du IIIè siècle résolvait déjà des équations (de plus haut degrés !), qui plus est en s'appuyant quant à lui sur un symbolisme élaboré.
+::: {style="text-align: center;" data-latex=""}
+[2 mal]{style="color: red;"},  [3 shay]{style="color: green;"},  [8 dirhams]{style="color: blue;"}.
+:::
 
 
-<!-- #### Le rôle des symboles mathématiques -->
+Il s'agit d'une collection, une aggrégation, comme dans *2 heures, 3 minutes, 8 secondes (2h03m08s)*. Ici l'inconnue *shay* fonctionne un peu comme une unité monétaire mystérieuse dont on ignore la valeur (ex : un sac de bonbons opaque) ; quant au *mal*, il correspond à une autre unité dont la valeur équivaut à *shay* multiplié par lui-même. C'est pourquoi ils ne pouvaient pas conceptuellement envisager des coefficients indéterminés $a$, $b$ ou $c$ et des équations du type $ax^2+bx+c=0$, pour la simple et bonne raison que leur système de notation permet de décrire une "espèce" inconnue, mais pas une quantité inconnue de cette espèce. Donc Al-Khwârizmî ne pouvait pas, dans ce paradigme, donner une formule générale comme celle utilisant le discriminant (cf. plus haut) en fonction des paramètres $a,b,c$ dans la mesure où ces quantités ne sont pas séparables de leur espèce respective. Al-Khwârizmî procède donc par l'exemple, il propose des problèmes concrets que le lecteur peut ensuite extrapoler à d'autres situations, problèmes qui possèdent une règle générale qu'il explicite en s'appuyant sur ces cas particuliers.
+
+Dans l'algère pré-moderne, ils concevaient par conséquent les monômes, les polynômes et les équations de manière très différente de la nôtre. Al-Khwârizmî posa des jalons essentiels en formalisant ses règles, les preuves, et en étudiant systématiquement les équations du second degré ramenées à une forme canonique, sans recourir au symbolisme. Pour autant, il n'était pas le premier dans l'histoire à triturer des équations, puisque [Diophante d'Alexandrie](https://fr.wikipedia.org/wiki/Diophante_d%27Alexandrie) maniait déjà des équations (de plus haut degrés !), qui plus est en s'appuyant quant à lui sur un symbolisme élaboré.
+
+
+#### Le rôle des symboles mathématiques
+
+##### Chez Diophante (Grèce antique du IIIè siècle)
+
+Diophante donne un nom et un symbole spécifique à chaque puissance jusqu'à l'exposant 6, puis combine les symboles de manière additive pour les puissances supérieures :
+
+| **Puissance moderne** | **Nom grec chez Diophante** | **Symbole** | **Signification et origine** |
+|:---:|:---|:---:|:---|
+| $x^0$ (unité) | *Monas* ($\mu\text{o}\nu\acute{\alpha}\varsigma$) | $\mathrm{M}^{\circ}$ | L'unité, les termes constants. |
+| $x^1$ (inconnue) | *Arithmos* ($\dot{\alpha}\rho\iota\theta\mu\acute{\text{o}}\varsigma$) | $\varsigma$ | « Le nombre » (ligature des premières lettres ou lettre finale). |
+| $x^2$ (carré) | *Dunamis* ($\delta\acute{\upsilon}\nu\alpha\mu\iota\varsigma$) | $\Delta^{\Upsilon}$ | « La puissance » (abréviation des deux premières lettres). |
+| $x^3$ (cube) | *Kubos* ($\kappa\acute{\upsilon}\beta\text{o}\varsigma$) | $\mathrm{K}^{\Upsilon}$ | « Le cube » (abréviation des deux premières lettres). |
+| $x^4$ | *Dunamodunamis* | $\Delta^{\Upsilon}\Delta$ | « Carré-carré » (addition des exposants $2 + 2$). |
+| $x^5$ | *Dunamokubos* | $\Delta\mathrm{K}^{\Upsilon}$ | « Carré-cube » (addition des exposants $2 + 3$). |
+| $x^6$ | *Kubokubos* | $\mathrm{K}^{\Upsilon}\mathrm{K}$ | « Cube-cube » (addition des exposants $3 + 3$). |
+
+: Notations des puissances chez Diophante d'Alexandrie {#tbl-diophante}
+
+Les nombres aussi étaient représentés par des symboles :
+
+| Valeur | Unités | Valeur | Dizaines | Valeur | Centaines |
+|:---:|:---:|:---:|:---:|:---:|:---:|
+| $1$ | $\alpha$ (*alpha*) | $10$ | $\iota$ (*iota*) | $100$ | $\rho$ (*rhô*) |
+| $2$ | $\beta$ (*bêta*) | $20$ | $\kappa$ (*kappa*) | $200$ | $\sigma$ (*sigma*) |
+| $3$ | $\gamma$ (*gamma*) | $30$ | $\lambda$ (*lambda*) | $300$ | $\tau$ (*tau*) |
+| $4$ | $\delta$ (*delta*) | $40$ | $\mu$ (*mu*) | $400$ | $\upsilon$ (*upsilon*) |
+| $5$ | $\epsilon$ (*epsilon*) | $50$ | $\nu$ (*nu*) | $500$ | $\phi$ (*phi*) |
+| $6$ | $\varsigma$ ou $\digamma$ (*stigma/digamma*) | $60$ | $\xi$ (*xi*) | $600$ | $\chi$ (*chi*) |
+| $7$ | $\zeta$ (*zêta*) | $70$ | $\text{o}$ (*omicron*) | $700$ | $\psi$ (*psi*) |
+| $8$ | $\eta$ (*êta*) | $80$ | $\pi$ (*pi*) | $800$ | $\omega$ (*oméga*) |
+| $9$ | $\theta$ (*thêta*) | $90$ | ϟ ou $\varphi$ (*koppa*) | $900$ | ϡ ou $\lambda$ (*sampi*) |
+
+: Système de numération alphabétique grecque {#tbl-num-grecque}
+
+Pour noter les milliers (de 1 000 à 9 000), on reprend les 9 premières lettres précédées d'une virgule ou d'un trait en bas à gauche (ex. ,α = 1 000). Et pour ne pas confondre un nombre avec un mot, les Grecs ajoutaient une barre horizontale au-dessus des lettres ou un accent aigu en haut à droite (ex. $\overline{\iota \delta }$ ou ιδ' pour 10 + 4 = 14).
+
+Reprenons l'exemple précédent : $${\color{red}2x^2}+{\color{green}3x}+{\color{blue}8}$$
+
+Avec les notations de Diophante, et en sachant qu'il  place le coefficient numérique *après* le symbole de la puissance, cela donne :
+
+$${\color{red}\Delta^{\Upsilon}\beta} \;\; {\color{green}\varsigma\gamma} \;\; {\color{blue}\mathrm{M}^{\circ}\eta}$$
+Ils juxtaposent les termes (sans virgule) pour représenter l'aggrégation de ces trois espèces
+
+
+Pour une expression comportant une soustraction :  $${\color{red}2x^2}+{\color{green}3x}-{\color{blue}8}$$ cela s'écrit en regroupant d'abord les termes positifs, suivis du symbole de soustraction $\pitchfork$[^80], puis des termes négatifs :
+
+$${\color{red}\Delta ^{\Upsilon }\overline{\beta }}\;\;{\color{blue}\mathrm{M}^{\circ }\overline{\eta }}\;\;\pitchfork \;\;{\color{green}\varsigma \overline{\gamma }}$$
+
+[^80]: abréviation du mot grec leipsis ($\lambda\epsilon\tilde{\iota}\psi\iota\varsigma$), qui signifie "manque" ou "défaut". Par exemple $2x-5$ équivaut à "deux nombres avec cinq unités manquantes", comme on pourrait dire "Deux heures moins cinq".
+
+La résolution d'une équation $${\color{red}2x^2}+{\color{green}3x}-{\color{blue}8}={\color{blue}12}$$
+
+se note $${\color{red}\Delta ^{\Upsilon }\overline{\beta }}\;\;{\color{blue}\mathrm{M}^{\circ }\overline{\eta }}\;\;\pitchfork \;\;{\color{green}\varsigma \overline{\gamma }} \;\; \iota^{\sigma} \;\; {\color{blue}\mathrm{M}^{\circ}\overline{\iota\beta}}$$
+
+où $\iota^{\sigma}$ symbolise l'égalité[^81].
+
+[^81]: abréviation du mot grec isos (${\mathit{\iota }}\mathit{\sigma }\text{o}\mathit{\varsigma }$, signifiant "égal"), formée des deux premières lettres $\iota$ (iota) et $\sigma$ (sigma).
+
+Dans [Arithmétiques](https://fr.wikipedia.org/wiki/Arithm%C3%A9tiques), Diophante énonce deux règles fondamentales de manipulation algébrique qui préfigurent l'*al-jabr* et l'*al-muqabala* d'Al-Khwarizmi, et permettent de résoudre ces équations[^82]. 
+
+<details>
+  <summary>Exemple de problème résolu par Diophante</summary>
+**Trouver deux nombres dont la somme est** $20$ ($\mathrm{M}^{\circ}\overline{\kappa}$) **et le produit est** $96$ ($\mathrm{M}^{\circ}\overline{\varphi\varsigma}$).
+
+*(Un cas d'application réel serait : déterminer les dimensions d'un terrain rectangulaire tel que son périmètre soit de 40 mètres et son aire de 96 mètres carrés.)*
+
+1. **Condition préalable (*Diorisme*)**
+
+Pour que le problème admette une solution rationnelle, le carré de la moitié de la somme diminué du produit doit être un carré parfait :
+$$\left(\frac{20}{2}\right)^2 - 96 = 100 - 96 = 4 = 2^2$$
+
+2. **Choix de l'inconnue auxiliaire**
+
+Ne disposant que d'une seule inconnue, l'*arithmos* ($\varsigma$), Diophante la définit comme l'excédent du plus grand nombre sur la moitié de la somme ($10$, soit $\mathrm{M}^{\circ}\overline{\iota}$) :
+
+* Le plus grand nombre : $\mathrm{M}^{\circ}\overline{\iota} \;\; \varsigma\overline{\alpha}$ *(soit $10 + x$)*
+* Le plus petit nombre : $\mathrm{M}^{\circ}\overline{\iota} \;\; \pitchfork \;\; \varsigma\overline{\alpha}$ *(soit $10 - x$)*
+
+La somme de ces deux expressions vaut bien $20$ quelle que soit la valeur de $\varsigma$.
+
+3. **Mise en équation et résolution**
+
+Le produit des deux nombres $(10 + x)(10 - x) = 100 - x^2$ est égal à $96$. Voici le déroulement complet des opérations selon les règles de Diophante :
+
+$$
+\begin{aligned}
+\mathrm{M}^{\circ}\overline{\rho} \;\; \pitchfork \;\; \Delta^{\Upsilon}\overline{\alpha} &\;\; \iota^{\sigma} \;\; \mathrm{M}^{\circ}\overline{\varphi\varsigma} && \text{(Équation initiale : } 100 - x^2 = 96\text{)} \\[6pt]
+\mathrm{M}^{\circ}\overline{\rho} &\;\; \iota^{\sigma} \;\; \Delta^{\Upsilon}\overline{\alpha} \;\; \mathrm{M}^{\circ}\overline{\varphi\varsigma} && \text{(Ajout du terme soustrait } \Delta^{\Upsilon}\overline{\alpha} \text{ des deux côtés)} \\[6pt]
+\Delta^{\Upsilon}\overline{\alpha} &\;\; \iota^{\sigma} \;\; \mathrm{M}^{\circ}\overline{\delta} && \text{(Soustraction de } \mathrm{M}^{\circ}\overline{\varphi\varsigma} = 96 \text{ de part et d'autre : } x^2 = 4\text{)} \\[6pt]
+\varsigma &\;\; \iota^{\sigma} \;\; \mathrm{M}^{\circ}\overline{\beta} && \text{(Extraction de la racine positive : } x = 2\text{)}
+\end{aligned}
+$$
+
+4. **Détermination des deux nombres**
+
+En substituant $\varsigma$ par sa valeur $\mathrm{M}^{\circ}\overline{\beta}$ ($2$), on obtient les deux nombres recherchés :
+
+$$
+\begin{aligned}
+\text{Grand nombre} &: \quad \mathrm{M}^{\circ}\overline{\iota} \;\; \mathrm{M}^{\circ}\overline{\beta} \;\; \iota^{\sigma} \;\; \mathrm{M}^{\circ}\overline{\iota\beta} \quad (10 + 2 = 12) \\[4pt]
+\text{Petit nombre} &: \quad \mathrm{M}^{\circ}\overline{\iota} \;\; \pitchfork \;\; \mathrm{M}^{\circ}\overline{\beta} \;\; \iota^{\sigma} \;\; \mathrm{M}^{\circ}\overline{\eta} \quad (10 - 2 = 8)
+\end{aligned}
+$$
+Le terrain a donc une longueur de 12 mètres sur une largeur de 8 mètres. Le périmètre vaut bien 40 mètres et l'aire 96 mètres carrés.
+</details>
+
+Leurs méthodes sont très semblables [@christianidis2013practicing], et Al-Khwarizmi ne semble pas avoir eu connaissance des écrits de Diophante.
+
+[^82]: Pour une présentation "grand public" voir [@conf-mathResoudre2025].
+
+Il s'agissait d'une [algèbre syncopée](https://fr.wikipedia.org/wiki/Alg%C3%A8bre_syncop%C3%A9e) (un intermédiaire entre l'écriture entièrement en mots et l'algèbre symbolique moderne), basée sur des abréviations de mots grecs. C'était donc davantage une sténographie, comme le souligne la page Wikipédia : 
+
+> Pour les mathématiciens utilisant l'algèbre syncopée, le pas n'est pas franchi de considérer les symboles comme des entités mathématiques à part entière. Notamment, il n'y a pas de symbole réservé pour l'inconnue d'une équation qui soit manipulable comme un nombre.
 
 <!-- L'ancêtre de notre $x$  -->
 
@@ -1603,8 +1722,7 @@ Dans l'algère pré-moderne, ils concevaient par conséquent les monômes, les p
 
 Pour paraphraser Albert Camus.
 
-> Grothendieck avait le don de choisir des noms marquants et évocateurs pour les nouveaux concepts ; il considérait d’ailleurs l’acte de nommer des objets mathématiques comme faisant partie intégrante de leur découverte, un moyen de les appréhender avant même qu’ils ne soient pleinement compris. L’un de ces termes est « étale » — un mot qui, en français, qualifie l’état de la mer à l’étale, c’est-à-dire au moment où la marée ne monte ni ne descend. À cet instant, la surface de la mer est parfaitement lisse, ce qui évoque la notion d’« espace de revêtement ». Comme Grothendieck l’explique dans *Récoltes et Semailles*, il a choisi le terme « topos » — qui signifie « lieu » en grec — pour suggérer l’idée de « l’objet par excellence » auquel s’applique l’intuition topologique. En parfaite adéquation avec le concept, le mot « topos » renvoie à la notion d’espace la plus fondamentale, la plus primordiale. Quant au terme « motif », il a été choisi pour évoquer les deux sens du mot : un thème récurrent, d’une part, et ce qui suscite une action, d’autre part.
-Le soin que Grothendieck apportait au choix des noms l’amenait à rejeter toute terminologie qu’il jugeait inappropriée : dans *Récoltes et Semailles*, il confie avoir ressenti un « recul intérieur » en entendant pour la première fois l’expression « faisceau pervers ». « Quelle idée de donner un tel nom à un objet mathématique ! » écrit-il. « Ou à toute autre chose ou être vivant, si ce n’est pour qualifier la sévérité d’une personne — car il est évident que, parmi toutes les « choses » de l’univers, nous, les humains, sommes les seuls à qui ce terme puisse jamais s’appliquer ». [@jackson_as_2004]
+> Grothendieck avait le don de choisir des noms marquants et évocateurs pour les nouveaux concepts ; il considérait d’ailleurs l’acte de nommer des objets mathématiques comme faisant partie intégrante de leur découverte, un moyen de les appréhender avant même qu’ils ne soient pleinement compris. L’un de ces termes est « étale » — un mot qui, en français, qualifie l’état de la mer à l’étale, c’est-à-dire au moment où la marée ne monte ni ne descend. À cet instant, la surface de la mer est parfaitement lisse, ce qui évoque la notion d’« espace de revêtement ». Comme Grothendieck l’explique dans *Récoltes et Semailles*, il a choisi le terme « topos » — qui signifie « lieu » en grec — pour suggérer l’idée de « l’objet par excellence » auquel s’applique l’intuition topologique. En parfaite adéquation avec le concept, le mot « topos » renvoie à la notion d’espace la plus fondamentale, la plus primordiale. Quant au terme « motif », il a été choisi pour évoquer les deux sens du mot : un thème récurrent, d’une part, et ce qui suscite une action, d’autre part. [@jackson_as_2004]
 
 Avis également partagé par [@cartier_pays_2014] :
 
@@ -1648,7 +1766,7 @@ quelle idée de donner un tel nom à une chose mathématique ! Ou même à toute
 ou être vivant, sauf à la rigueur à une personne — car il est évident que de toutes les “choses”
 de l’univers, nous autres humains sommes les seuls à qui ce terme puisse parfois s’appliquer...
 
-Un autre exemple, qui lui aurait probablement fait hausser les épaules, fut le manque d'inspiration de [Vladimir Drinfeld](https://en.wikipedia.org/wiki/Vladimir_Drinfeld) pour baptiser cet objet géométrique généralisant les [modules de Drinfeld](https://en.wikipedia.org/wiki/Drinfeld_module) qu'il nomma *shtuka*  (ou *chtouca*), qui vient du russe *[штука]*, mot familier qui signifie  "truc", "machin" ou "chose", provenant lui-même de l'allemand *Stück*[^76]. Tiens revoilà "la chose", mais cette fois elle ne désigne l'inconnue d'une équation, mais un [truc](https://www.radiofrance.fr/franceculture/podcasts/le-journal-de-la-philo/philosophie-du-truc-3085937) bien plus abstrait qui fait le pont entre la théorie des nombres et la géométrie, et dont l'explication ne tiendrait pas dans la marge[^77].
+Un autre exemple, qui lui aurait probablement fait hausser les épaules, fut le manque d'inspiration de [Vladimir Drinfeld](https://en.wikipedia.org/wiki/Vladimir_Drinfeld) pour baptiser cet objet géométrique généralisant les [modules de Drinfeld](https://en.wikipedia.org/wiki/Drinfeld_module) qu'il nomma *shtuka*  (ou *chtouca*), qui vient du russe *штука*, mot familier qui signifie  "truc", "machin" ou "chose", provenant lui-même de l'allemand *Stück*[^76]. Tiens revoilà "la chose", mais cette fois elle ne désigne l'inconnue d'une équation, mais un [truc](https://www.radiofrance.fr/franceculture/podcasts/le-journal-de-la-philo/philosophie-du-truc-3085937) bien plus abstrait qui fait le pont entre la théorie des nombres et la géométrie, et dont l'explication ne tiendrait pas dans la marge[^77].
 
 [^76]: Comme on dit chez moi en [bon lorrain](https://www.le-lorrain.fr/blog/2015/07/07/tu-sais-que-tu-es-lorrain-si/) : "prendre un p"tit Stück", pour désigner un morceau (de gâteau par exemple).
 
