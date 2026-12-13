@@ -1368,7 +1368,7 @@ Décortiquons ces 4 étapes :
 
 ![](images/completion-carre-empilement.png){width=80% fig-align="center"}
 
-2. L'astuce géométrique pour répondre à cette question consiste à "briser" le [rectangle]{style="color: green;"} en deux moitiés de longueur $\frac{1}{2}$ (et toujours de largeur $x$), puis à pivoter et déplacer la demi-part extérieure du [rectangle]{style="color: green;"} en dessous du [carré]{style="color: red;"} afin de former un [gnomon](https://fr.wikipedia.org/wiki/Gnomon_(g%C3%A9om%C3%A9trie)), à savoir ici un plus grand carré auquel on retire un coin (lui-même carré, en pointillés).
+2. L'astuce géométrique pour répondre à cette question consiste à "briser" le [rectangle]{style="color: green;"} en deux moitiés de longueur $\frac{1}{2}$ (et toujours de largeur $x$), puis à pivoter et déplacer la demi-part extérieure du [rectangle]{style="color: green;"} en dessous du [carré]{style="color: red;"} afin de former un [gnomon](https://fr.wikipedia.org/wiki/Gnomon_(g%C3%A9om%C3%A9trie)) (une équerre), constitué d'un plus grand carré auquel on a retiré un coin (lui-même carré, en pointillés).
 
 ![](images/completion-carre-gnomon.png){width=50% fig-align="center"}
 
@@ -1432,7 +1432,8 @@ exactement le même jeu du carré. À grand renfort de questions, il lui fait d�
 instituteurs et institutrices : nous leur devons tant.
 
 [^75]: Dans ce texte, Étienne Ghys montre aussi comment l’irrationnel en mathématiques naît paradoxalement d’une démarche rationnelle et démonstrative qui bouscule l’intuition première. Selon la légende [Hippase de Métaponte
-](https://fr.wikipedia.org/wiki/Hippase_de_M%C3%A9taponte), en découvrant l'existence de grandeurs incommensurables, se serait potentiellement fait jeté à la mer par ses condisciples. 
+](https://fr.wikipedia.org/wiki/Hippase_de_M%C3%A9taponte), en découvrant l'existence de grandeurs incommensurables, se serait fait jeté à la mer par ses condisciples. 
+    ![](images/hippase.png) 
 
 Il me semble que cette [algèbre géométrique](https://fr.wikipedia.org/wiki/Alg%C3%A8bre_g%C3%A9om%C3%A9trique) est particulièrement propice à cette *domestication des yeux» qui s’accompagne d’une «domestication des gestes» et du «discours»* permettant d'appréhender **avec sens** les relations algébriques que les élèves doivent utiliser. 
 
@@ -1623,8 +1624,6 @@ justement cette puissance à cerner par des mots, et à exprimer de façon parfa
 telles choses mathématiques qui au premier abord se présentent sous une forme si élusive, ou
 si mystérieuse, qu’elles paraissent au-delà des mots...
 
-> Le soin extrême que j’accorde aux noms donnés aux choses découle naturellement du respect que j’ai pour ces choses, dont le nom est censé exprimer l’essence, ou du moins quelque aspect essentiel. Par les échos qui me parviennent, j’ai été choqué plus d’une fois par l’affectation de dédain qui aujourd’hui semble de mise vis-à-vis de cette attitude de respect, dédain qui s’exprime parfois par l’usage de noms abracadabrants pour des notions importantes.
-
 > Quant à exprimer une grande idée, “la dire” donc, c’est là, le plus souvent, une chose
 presque aussi délicate que sa conception même et sa lente gestation dans celui qui l’a conçue
 — ou pour mieux dire, ce laborieux travail de gestation et de formation n’est autre justement
@@ -1636,6 +1635,24 @@ et des années. Nommer simplement l’idée, par quelque formule frappante, ou p
 reconnaître un visage. Et quand l’idée est arrivée en pleine maturité, cent pages peut-être
 suffiront à l’exprimer, à la pleine satisfaction de l’ouvrier en qui elle était née — comme il se
 peut aussi que dix mille pages, longuement travaillées et pesées, n’y suffiront pas.
+
+> Le soin extrême que j’accorde aux noms donnés aux choses découle naturellement du respect que j’ai pour ces choses, dont le nom est censé exprimer l’essence, ou du moins quelque aspect essentiel. Par les échos qui me parviennent, j’ai été choqué plus d’une fois par l’affectation de dédain qui aujourd’hui semble de mise vis-à-vis de cette attitude de respect, dédain qui s’exprime parfois par l’usage de noms abracadabrants pour des notions importantes.
+
+On peut par exemple mentionner les [faisceaux pervers](https://fr.wikipedia.org/wiki/Faisceau_pervers), dont [Mark Goresky](https://fr.wikipedia.org/wiki/Mark_Goresky) retracera l'[origine](https://mathoverflow.net/questions/29970/what-is-the-etymology-of-the-term-perverse-sheaf), et qui n'était pas du goût de Grothendieck :
+
+> Je me rappelle bien, la première fois que j’ai entendu ce nom “faisceaux pervers”, il doit y avoir deux ou trois ans, qu’il m’avait frappé désagréablement, il suscitait en moi
+un sentiment de malaise. Ce sentiment est réapparu les deux ou trois fois où j’ai réentendu
+ce nom insolite. Il y avait une sorte de “recul” intérieur, qui restait à fleur de conscience et se
+serait exprimé sans doute (si je m’étais arrêté à l’examiner alors) par quelque chose comme:
+quelle idée de donner un tel nom à une chose mathématique ! Ou même à toute autre chose
+ou être vivant, sauf à la rigueur à une personne — car il est évident que de toutes les “choses”
+de l’univers, nous autres humains sommes les seuls à qui ce terme puisse parfois s’appliquer...
+
+Un autre exemple, qui lui aurait probablement fait hausser les épaules, fut le manque d'inspiration de [Vladimir Drinfeld](https://en.wikipedia.org/wiki/Vladimir_Drinfeld) pour baptiser cet objet géométrique généralisant les [modules de Drinfeld](https://en.wikipedia.org/wiki/Drinfeld_module) qu'il nomma *shtuka*  (ou *chtouca*), qui vient du russe *[штука]*, mot familier qui signifie  "truc", "machin" ou "chose", provenant lui-même de l'allemand *Stück*[^76]. Tiens revoilà "la chose", mais cette fois elle ne désigne l'inconnue d'une équation, mais un [truc](https://www.radiofrance.fr/franceculture/podcasts/le-journal-de-la-philo/philosophie-du-truc-3085937) bien plus abstrait qui fait le pont entre la théorie des nombres et la géométrie, et dont l'explication ne tiendrait pas dans la marge[^77].
+
+[^76]: Comme on dit chez moi en [bon lorrain](https://www.le-lorrain.fr/blog/2015/07/07/tu-sais-que-tu-es-lorrain-si/) : "prendre un p"tit Stück", pour désigner un morceau (de gâteau par exemple).
+
+[^77]: Blague à part, le concept de *chtouca absolu* défraie la chronique avec ces [récentes découvertes mathématiques par IA](https://x.com/__alpoge__/status/2130080183470411888) donnant à [Levent Alpöge](https://fr.wikipedia.org/wiki/Levent_Alp%C3%B6ge) *l’impression de pouvoir enfin rencontrer les entiers pour la première fois*.
 
 <!-- langage-image -->
 
