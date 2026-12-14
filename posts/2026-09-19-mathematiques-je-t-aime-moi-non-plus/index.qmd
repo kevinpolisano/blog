@@ -1574,13 +1574,13 @@ $${\color{red}\Delta^{\Upsilon}\beta} \;\; {\color{green}\varsigma\gamma} \;\; {
 Ils juxtaposent les termes (sans virgule) pour représenter l'aggrégation de ces trois espèces
 
 
-Pour une expression comportant une soustraction :  $${\color{red}2x^2}+{\color{green}3x}-{\color{blue}8}$$ cela s'écrit en regroupant d'abord les termes positifs, suivis du symbole de soustraction $\pitchfork$[^80], puis des termes négatifs :
+Pour une expression comportant une soustraction :  $${\color{red}2x^2}-{\color{green}3x}+{\color{blue}8}$$ cela s'écrit en regroupant d'abord les termes positifs, suivis du symbole de soustraction $\pitchfork$[^80], puis des termes négatifs :
 
 $${\color{red}\Delta ^{\Upsilon }\overline{\beta }}\;\;{\color{blue}\mathrm{M}^{\circ }\overline{\eta }}\;\;\pitchfork \;\;{\color{green}\varsigma \overline{\gamma }}$$
 
-[^80]: abréviation du mot grec leipsis ($\lambda\epsilon\tilde{\iota}\psi\iota\varsigma$), qui signifie "manque" ou "défaut". Par exemple $2x-5$ équivaut à "deux nombres avec cinq unités manquantes", comme on pourrait dire "Deux heures moins cinq".
+[^80]: abréviation du mot grec leipsis ($\lambda\epsilon\tilde{\iota}\psi\iota\varsigma$), qui signifie "manque" ou "défaut". Par exemple $2x-5$ équivaut à "deux nombres avec cinq unités manquantes", comme on pourrait dire "deux heures moins cinq".
 
-La résolution d'une équation $${\color{red}2x^2}+{\color{green}3x}-{\color{blue}8}={\color{blue}12}$$
+La résolution d'une équation $${\color{red}2x^2}-{\color{green}3x}+{\color{blue}8}={\color{blue}12}$$
 
 se note $${\color{red}\Delta ^{\Upsilon }\overline{\beta }}\;\;{\color{blue}\mathrm{M}^{\circ }\overline{\eta }}\;\;\pitchfork \;\;{\color{green}\varsigma \overline{\gamma }} \;\; \iota^{\sigma} \;\; {\color{blue}\mathrm{M}^{\circ}\overline{\iota\beta}}$$
 
@@ -1636,11 +1636,16 @@ $$
 Le terrain a donc une longueur de 12 mètres sur une largeur de 8 mètres. Le périmètre vaut bien 40 mètres et l'aire 96 mètres carrés.
 </details>
 
-Leurs méthodes sont très semblables [@christianidis2013practicing], et Al-Khwarizmi ne semble pas avoir eu connaissance des écrits de Diophante.
+Leurs méthodes sont très semblables[^83] [@christianidis2013practicing], et Al-Khwarizmi ne semble pas avoir eu connaissance des écrits de Diophante[^84].
 
 [^82]: Pour une présentation "grand public" voir [@conf-mathResoudre2025].
 
-Il s'agissait d'une [algèbre syncopée](https://fr.wikipedia.org/wiki/Alg%C3%A8bre_syncop%C3%A9e) (un intermédiaire entre l'écriture entièrement en mots et l'algèbre symbolique moderne), basée sur des abréviations de mots grecs. C'était donc davantage une sténographie, comme le souligne la page Wikipédia : 
+[^83]: Je ne rentre pas dans les débats historiographiques avec [Roshdi Rashed](https://fr.wikipedia.org/wiki/Roshdi_Rashed), qui s’inscrivent dans des discussions spécialisées sur la nature de l’algèbre arabe, l’articulation entre preuves géométriques et procédures arithmétiques ou algébriques, et la filiation entre l’Antiquité tardive et l’âge classique islamique. Voir par exemple [@Aestimatio].
+
+[^84]: Il existait cependant une transmission orale dont a pu bénéficier Al-Khwarizmi.
+
+
+Il s'agissait d'une [algèbre syncopée](https://fr.wikipedia.org/wiki/Alg%C3%A8bre_syncop%C3%A9e) (un intermédiaire entre l'écriture entièrement en mots et l'algèbre symbolique moderne), basée sur des abréviations de mots grecs. C'était donc davantage une sténographie, e une formulation qui avait de commun avec l'époque médiévale de rester cantonnée aux espèces, comme le souligne la page Wikipédia : 
 
 > Pour les mathématiciens utilisant l'algèbre syncopée, le pas n'est pas franchi de considérer les symboles comme des entités mathématiques à part entière. Notamment, il n'y a pas de symbole réservé pour l'inconnue d'une équation qui soit manipulable comme un nombre.
 
